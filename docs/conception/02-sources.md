@@ -13,7 +13,6 @@ Première lecture de cadrage du corpus de dix PDF, avec lecture des résumés et
 | S7 | A_Review_of_Machine_Learning_in_Embedded_Space_Systems_Challenges_Techniques_and_Future_Directions.pdf | Eshaq et al., 2026 ; DOI 10.1109/ACCESS.2026.3711682 ; résumé p. 1. IA embarquée sous contraintes de puissance, mémoire et fiabilité. |
 | S8 | SSDS SmallSat 2026-STRIVES-corrected2.pdf | NASA, Jan Stupl, 25 août 2026 ; titre p. 1. Essaims, nouvelles plateformes, IA et edge computing ; détails des démonstrations à dépouiller. |
 | S9 | IAC2025_OPAL_article_author_version.pdf | Gros, Cantos Gálvez et Celette, *Application of autophage rocket propulsion to high thrust in-space transportation: a performance and feasibility analysis*, 76e IAC, septembre 2025 ; version auteur déposée sur HAL le 3 février 2026, DOI 10.52202/083090-0076. Principe p. 4–5 PDF, méthode et hypothèses de masse p. 5–7, avantages et défis d’usage spatial p. 8. Résultats de performances modélisés, non démonstration en vol. [Notice HAL](https://hal.science/hal-05491987v1). |
-| S4-web | S0094576526007319.html | Métadonnées de S4, DOI 10.1016/j.actaastro.2026.10.049. Doublon documentaire, pas source indépendante. |
 
 ## Discipline scientifique
 
