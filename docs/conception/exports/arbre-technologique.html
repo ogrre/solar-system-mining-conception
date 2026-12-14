@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solar System Mining — Arbre technologique - 知识图谱</title>
+  <script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6/css/all.min.css" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; transition: background 0.5s ease; }
+
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+    .fade-in { animation: fadeIn 0.6s ease-out; }
+
+    .toolbar { display: flex; align-items: center; justify-content: space-between; padding: 12px 24px; border-bottom: 1px solid var(--border); transition: background 0.4s ease; }
+    .toolbar h1 { font-size: 18px; font-weight: 700; }
+    .toolbar-controls { display: flex; gap: 8px; align-items: center; }
+
+    .btn { padding: 6px 14px; border-radius: 6px; border: 1px solid var(--border); cursor: pointer; font-size: 13px; transition: all 0.2s ease; display: inline-flex; align-items: center; gap: 6px; }
+    .btn:hover { transform: scale(1.05); }
+    .btn.active { font-weight: 600; }
+
+    .chart-container { width: 100%; height: calc(100vh - 100px); position: relative; }
+    .chart-container::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 48px;
+      background: linear-gradient(transparent, var(--toolbar-fade, rgba(17,22,56,0.9)));
+      pointer-events: none;
+      z-index: 10;
+    }
+
+    .footer-tips { padding: 8px 24px; border-top: 1px solid var(--border); font-size: 12px; text-align: center; transition: background 0.4s ease; }
+
+    select.ctrl-select { padding: 6px 10px; border-radius: 6px; border: 1px solid var(--border); font-size: 13px; cursor: pointer; transition: all 0.2s ease; }
+    select.ctrl-select:hover { transform: scale(1.03); }
+  </style>
+</head>
+<body>
+  <div class="toolbar fade-in" id="toolbar">
+    <h1 id="pageTitle"><i class="fas fa-project-diagram" style="margin-right:8px;"></i>Solar System Mining — Arbre technologique</h1>
+    <div class="toolbar-controls">
+      <button class="btn" id="btnForce" onclick="switchLayout('force')"><i class="fas fa-project-diagram"></i> 力导向</button>
+      <button class="btn" id="btnRadial" onclick="switchLayout('radial')"><i class="fas fa-bullseye"></i> 辐射状</button>
+      <select class="ctrl-select" id="themeSelect" onchange="switchTheme(this.value)">
+        <option value="dark-tech">暗色科技</option>
+        <option value="nature-fresh">自然清新</option>
+        <option value="warm-sunset">暖阳落日</option>
+        <option value="ocean-deep">深海幽蓝</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="chart-container fade-in" id="chart"></div>
+
+  <div class="footer-tips fade-in" id="footer">
+    <i class="fas fa-info-circle"></i> 操作提示：悬停查看详情 &nbsp;|&nbsp; 点击高亮关联节点 &nbsp;|&nbsp; 拖拽调整布局 &nbsp;|&nbsp; 滚轮缩放
+  </div>
+
+  <script>
+    const themes = {"dark-tech":{"name":"暗色科技","background":"#0a0e27","cardBg":"#111638","toolbarBg":"#111638","textPrimary":"#e0e0ff","textSecondary":"#8888aa","borderColor":"#1e2250","buttonBg":"#1a1f4e","buttonHoverBg":"#2a2f6e","buttonActiveBg":"#3a3f8e","tooltipBg":"rgba(17,22,56,0.95)","colors":["#00d4ff","#7b2ff7","#ff6b6b","#ffd93d","#00ff88","#ff8c42","#b388ff","#64ffda"],"lineColor":"rgba(100,180,255,0.35)","lineHighlight":"rgba(0,212,255,0.85)"},"nature-fresh":{"name":"自然清新","background":"#f0f7ee","cardBg":"#ffffff","toolbarBg":"#ffffff","textPrimary":"#1b4332","textSecondary":"#52796f","borderColor":"#d8f3dc","buttonBg":"#d8f3dc","buttonHoverBg":"#b7e4c7","buttonActiveBg":"#95d5b2","tooltipBg":"rgba(255,255,255,0.95)","colors":["#2d6a4f","#e07a5f","#3d405b","#81b29a","#f2cc8f","#264653","#e76f51","#6d6875"],"lineColor":"rgba(45,106,79,0.3)","lineHighlight":"rgba(45,106,79,0.75)"},"warm-sunset":{"name":"暖阳落日","background":"#1a1420","cardBg":"#2a1f30","toolbarBg":"#2a1f30","textPrimary":"#fde8d0","textSecondary":"#c9a87c","borderColor":"#3d2a4a","buttonBg":"#3d2a4a","buttonHoverBg":"#5a3d6a","buttonActiveBg":"#f59e0b","tooltipBg":"rgba(42,31,48,0.95)","colors":["#fbbf24","#f97316","#ef4444","#a855f7","#ec4899","#fcd34d","#fb923c","#8b5cf6"],"lineColor":"rgba(251,191,36,0.25)","lineHighlight":"rgba(251,191,36,0.7)"},"ocean-deep":{"name":"深海幽蓝","background":"#0b1a33","cardBg":"#0f2244","toolbarBg":"#0f2244","textPrimary":"#caf0f8","textSecondary":"#90e0ef","borderColor":"#023e8a","buttonBg":"#023e8a","buttonHoverBg":"#0077b6","buttonActiveBg":"#0096c7","tooltipBg":"rgba(15,34,68,0.95)","colors":["#48cae4","#ff6b6b","#ffd93d","#00ff88","#b388ff","#f77f00","#e0aaff","#00d4ff"],"lineColor":"rgba(72,202,228,0.3)","lineHighlight":"rgba(72,202,228,0.75)"}};
+    const layouts = {"force":{"name":"力导向","icon":"fa-project-diagram","echarts":{"layout":"force","force":{"repulsion":300,"gravity":0.1,"edgeLength":[80,200],"friction":0.6},"roam":true,"draggable":true}},"radial":{"name":"辐射状","icon":"fa-bullseye","echarts":{"layout":"circular","circular":{"rotateLabel":true},"roam":true,"draggable":true}}};
+    const graphData = {"nodes":[{"id":"T01","name":"T01 — Services de lancement","category":"Départ et prospection","weight":60,"description":"Plusieurs offres déjà qualifiées ; capacité, destination et budget limités","prerequisites":"Société créée ; disponible immédiatement","evidence":"E / S3 p. 1","tier":0},{"id":"T02","name":"T02 — Avionique et communications","category":"Départ et prospection","weight":60,"description":"Contrôle d'une sonde ; disponibilité des liaisons","prerequisites":"T01","evidence":"D / S5 p. 1","tier":1},{"id":"T03","name":"T03 — Énergie et thermique","category":"Départ et prospection","weight":60,"description":"Alimente les équipements ; énergie et chaleur limitent le débit","prerequisites":"T01","evidence":"E / S1 p. 1","tier":1},{"id":"T04","name":"T04 — Prospection lunaire","category":"Départ et prospection","weight":60,"description":"Carte de ressources et incertitude sur le gisement","prerequisites":"T02, T03","evidence":"E / S1 pp. 2–5","tier":2},{"id":"T05","name":"T05 — Installation robotique","category":"Départ et prospection","weight":60,"description":"Installer un site ; fret et qualification","prerequisites":"T04","evidence":"P / —","tier":3},{"id":"T06","name":"T06 — Protection et maintenance","category":"Industrie lunaire","weight":60,"description":"Tenue dans le temps ; pièces importées","prerequisites":"T05","evidence":"P / —","tier":4},{"id":"T07","name":"T07 — Réseau énergétique","category":"Industrie lunaire","weight":60,"description":"Production durable sous profil d'éclairement ; stockage dimensionné","prerequisites":"T03, T05","evidence":"E / S1 p. 1","tier":4},{"id":"T08","name":"T08 — Excavation du régolithe","category":"Industrie lunaire","weight":60,"description":"Alimente les procédés ; usure et composition","prerequisites":"T06, T07","evidence":"E / S1 pp. 4–9","tier":5},{"id":"T09","name":"T09 — Extraction de glace","category":"Industrie lunaire","weight":60,"description":"Eau brute ; ressource locale et chaleur nécessaires","prerequisites":"T08, gisement glacé confirmé","evidence":"D / S1 pp. 4–5","tier":6},{"id":"T10","name":"T10 — Purification de l’eau","category":"Industrie lunaire","weight":60,"description":"Eau utilisable ou vendable ; qualité et capacité","prerequisites":"T09","evidence":"E / S1 pp. 4–5","tier":7},{"id":"T11","name":"T11 — Électrolyse de l’eau","category":"Industrie lunaire","weight":60,"description":"Oxygène et hydrogène ; consommation d'eau et d'énergie","prerequisites":"T10","evidence":"D / S1 p. 4","tier":8},{"id":"T12","name":"T12 — Réduction par hydrogène","category":"Industrie lunaire","weight":60,"description":"Eau intermédiaire puis récupération d'oxygène ; recyclage du réactif","prerequisites":"T08, hydrogène importé OU T11","evidence":"D / S1 pp. 4–7","tier":8},{"id":"T13","name":"T13 — Électrolyse du régolithe","category":"Industrie lunaire","weight":60,"description":"Oxygène et produits métalliques ; haute température et tenue des matériaux","prerequisites":"T08, énergie haute puissance qualifiée","evidence":"D / S1 pp. 6–7","tier":8},{"id":"T14","name":"T14 — Réduction carbothermique","category":"Industrie lunaire","weight":60,"description":"Autre filière d'oxygène ; réactifs et chaleur","prerequisites":"T08, réactifs carbonés importés","evidence":"D / S1 p. 7","tier":8},{"id":"T15","name":"T15 — Stockage d’oxygène","category":"Industrie lunaire","weight":60,"description":"Lot livré conforme ; purification, stockage et contrôle qualité","prerequisites":"T11 OU T12 OU T13 OU T14","evidence":"E / S1 pp. 6–7","tier":9},{"id":"T16","name":"T16 — Cryogénie et transfert","category":"Industrie lunaire","weight":60,"description":"Ravitaillement ; refroidissement, pertes et interfaces","prerequisites":"T15, T07","evidence":"E / S3 p. 1","tier":10},{"id":"T17","name":"T17 — Construction par frittage","category":"Industrie lunaire","weight":60,"description":"Surfaces et éléments locaux ; qualification mécanique","prerequisites":"T08","evidence":"D / S1 pp. 8–9","tier":6},{"id":"T18","name":"T18 — Valorisation des métaux","category":"Industrie lunaire","weight":60,"description":"Matière utilisable ; séparation et qualité à démontrer","prerequisites":"T13","evidence":"E / S1 pp. 6–7","tier":9},{"id":"T19","name":"T19 — Atelier de pièces","category":"Industrie lunaire","weight":60,"description":"Réduit certaines importations ; pas d'électronique produite localement","prerequisites":"T17, T18","evidence":"E / S1 p. 1","tier":10},{"id":"T20","name":"T20 — Diagnostic embarqué","category":"Automatisation et orbite","weight":60,"description":"Détection de défauts ; calcul, capteurs et validation","prerequisites":"T02, T06","evidence":"E / S5, S7 p. 1","tier":4},{"id":"T21","name":"T21 — Autonomie supervisée","category":"Automatisation et orbite","weight":60,"description":"Moins d'interventions ; limites de sûreté et d'énergie","prerequisites":"T20","evidence":"E / S7 p. 1","tier":5},{"id":"T22","name":"T22 — Coordination de robots","category":"Automatisation et orbite","weight":60,"description":"Plusieurs unités coopèrent ; communications et pannes communes","prerequisites":"T21","evidence":"E / S8 p. 1","tier":6},{"id":"T23","name":"T23 — Interfaces orbitales","category":"Automatisation et orbite","weight":60,"description":"Modules compatibles ; qualification des connexions","prerequisites":"T02","evidence":"D / S6 p. 1","tier":2},{"id":"T24","name":"T24 — Assemblage et dépôt orbital","category":"Automatisation et orbite","weight":60,"description":"Réseau logistique ; chantier et entretien","prerequisites":"T23, T16","evidence":"E / S6, S3 p. 1","tier":11},{"id":"T25","name":"T25 — Prospection d’astéroïdes","category":"Astéroïdes","weight":60,"description":"Choix de cible et estimation des ressources","prerequisites":"T02, T03","evidence":"P / —","tier":3},{"id":"T26","name":"T26 — Collecte en faible gravité","category":"Astéroïdes","weight":60,"description":"Matière confinée ; forces de réaction et poussière","prerequisites":"T25, T21","evidence":"P / —","tier":6},{"id":"T27","name":"T27 — Volatils astéroïdaux","category":"Astéroïdes","weight":60,"description":"Eau pour clients spatiaux ; composition variable","prerequisites":"T26, cible adaptée","evidence":"P / —","tier":7},{"id":"T28","name":"T28 — Métaux astéroïdaux","category":"Astéroïdes","weight":60,"description":"Produits métalliques ; marché et coût du retour à établir","prerequisites":"T26, cible adaptée","evidence":"P / —","tier":7},{"id":"T29","name":"T29 — Fret électrique solaire","category":"Propulsion avancée","weight":60,"description":"Transport économe en ergols ; puissance et durée limitantes","prerequisites":"T02, T03","evidence":"P / —","tier":3},{"id":"T30","name":"T30 — Fission et radiateurs","category":"Propulsion avancée","weight":60,"description":"Puissance indépendante de l'éclairement ; masse et refroidissement","prerequisites":"T20, T23","evidence":"E / S4 p. 1","tier":6},{"id":"T31","name":"T31 — Propulsion nucléaire électrique","category":"Propulsion avancée","weight":60,"description":"Missions énergivores ; faible accélération et masse système","prerequisites":"T30, propulsion électrique qualifiée (T29)","evidence":"E / S4 p. 1","tier":8},{"id":"T32","name":"T32 — Propulsion nucléaire thermique","category":"Propulsion avancée","weight":60,"description":"Forte poussée ; hydrogène, protections et essais dédiés","prerequisites":"T16, réacteur propulsif spécifiquement qualifié","evidence":"E / S4 p. 1","tier":8},{"id":"T33","name":"T33 — Fret et reconnaissance Mars","category":"Mars","weight":60,"description":"Déployer une mission préparatoire ; fenêtre et atterrissage","prerequisites":"T02, T03, transport martien acheté OU T29","evidence":"P / —","tier":4},{"id":"T34","name":"T34 — Eau et oxygène sur Mars","category":"Mars","weight":60,"description":"Production locale ; gisement et procédé spécifiques à valider","prerequisites":"T33, énergie locale qualifiée","evidence":"P / —","tier":7},{"id":"T35","name":"T35 — Habitat et support-vie","category":"Mars","weight":60,"description":"Présence humaine ; secours, recyclage et réserves","prerequisites":"T34, systèmes habités importés et qualifiés","evidence":"P / S2 à dépouiller","tier":8},{"id":"T36","name":"T36 — Agriculture contrôlée","category":"Mars","weight":60,"description":"Réduction d'une partie du fret alimentaire ; eau, lumière et nutriments","prerequisites":"T35","evidence":"P / —","tier":9},{"id":"T37","name":"T37 — Industrie martienne","category":"Mars","weight":60,"description":"Extension de colonie ; dépendances terrestres persistantes","prerequisites":"T35, atelier adapté qualifié","evidence":"P / —","tier":10},{"id":"T38","name":"T38 — Propulsion à fusion","category":"Propulsion avancée","weight":60,"description":"Extension très lointaine ; masse, chaleur et confinement","prerequisites":"T31, démonstrateur à bilan système positif","evidence":"F / S4 p. 1","tier":10},{"id":"T39","name":"T39 — Intégration de lanceurs","category":"Lanceurs","weight":60,"description":"Concevoir sa gamme ; interfaces et compétences","prerequisites":"T01, bureau d'études et composants achetés qualifiés","evidence":"P / —","tier":2},{"id":"T40","name":"T40 — Qualification moteurs et structures","category":"Lanceurs","weight":60,"description":"Maîtrise industrielle ; essais, matériaux et contrôle qualité","prerequisites":"T39, bancs d'essai financés","evidence":"E / S3 p. 1 ; progression proposée","tier":4},{"id":"T41","name":"T41 — Usine de fusées","category":"Lanceurs","weight":60,"description":"Produire des lanceurs ; cadence, travail et fonds immobilisés","prerequisites":"T40, usine construite et approvisionnée","evidence":"P / —","tier":6},{"id":"T42","name":"T42 — Qualification en vol","category":"Lanceurs","weight":60,"description":"Démontrer la capacité ; campagnes d'essais et coût des vols","prerequisites":"T41, pas de tir compatible loué, équipe d'opérations","evidence":"P / —","tier":8},{"id":"T43","name":"T43 — Acquisition d’un pas de tir","category":"Lanceurs","weight":60,"description":"Infrastructure propre ; maintenance, compatibilité et cadence","prerequisites":"T42, site acquis et moyens sol qualifiés","evidence":"P / —","tier":9},{"id":"T44","name":"T44 — Lancements commerciaux","category":"Lanceurs","weight":60,"description":"Lancer ses charges et vendre du fret ; coûts complets et demande limitée","prerequisites":"T42, pas de tir loué OU T43","evidence":"P / —","tier":9},{"id":"T45","name":"T45 — Récupération et réutilisation","category":"Lanceurs","weight":60,"description":"Réutilisation ; inspection, durée de vie et délai de remise en état","prerequisites":"T44, systèmes de récupération qualifiés et atelier adapté","evidence":"E / S3 p. 1 ; progression proposée","tier":10}],"links":[{"source":"T01","target":"T02","relation":"Prérequis"},{"source":"T01","target":"T03","relation":"Prérequis"},{"source":"T02","target":"T04","relation":"Prérequis"},{"source":"T03","target":"T04","relation":"Prérequis"},{"source":"T04","target":"T05","relation":"Prérequis"},{"source":"T05","target":"T06","relation":"Prérequis"},{"source":"T03","target":"T07","relation":"Prérequis"},{"source":"T05","target":"T07","relation":"Prérequis"},{"source":"T06","target":"T08","relation":"Prérequis"},{"source":"T07","target":"T08","relation":"Prérequis"},{"source":"T08","target":"T09","relation":"Prérequis"},{"source":"T09","target":"T10","relation":"Prérequis"},{"source":"T10","target":"T11","relation":"Prérequis"},{"source":"T08","target":"T12","relation":"Prérequis"},{"source":"T11","target":"T12","relation":"Alternative possible"},{"source":"T08","target":"T13","relation":"Prérequis"},{"source":"T08","target":"T14","relation":"Prérequis"},{"source":"T11","target":"T15","relation":"Alternative possible"},{"source":"T12","target":"T15","relation":"Alternative possible"},{"source":"T13","target":"T15","relation":"Alternative possible"},{"source":"T14","target":"T15","relation":"Alternative possible"},{"source":"T15","target":"T16","relation":"Prérequis"},{"source":"T07","target":"T16","relation":"Prérequis"},{"source":"T08","target":"T17","relation":"Prérequis"},{"source":"T13","target":"T18","relation":"Prérequis"},{"source":"T17","target":"T19","relation":"Prérequis"},{"source":"T18","target":"T19","relation":"Prérequis"},{"source":"T02","target":"T20","relation":"Prérequis"},{"source":"T06","target":"T20","relation":"Prérequis"},{"source":"T20","target":"T21","relation":"Prérequis"},{"source":"T21","target":"T22","relation":"Prérequis"},{"source":"T02","target":"T23","relation":"Prérequis"},{"source":"T23","target":"T24","relation":"Prérequis"},{"source":"T16","target":"T24","relation":"Prérequis"},{"source":"T02","target":"T25","relation":"Prérequis"},{"source":"T03","target":"T25","relation":"Prérequis"},{"source":"T25","target":"T26","relation":"Prérequis"},{"source":"T21","target":"T26","relation":"Prérequis"},{"source":"T26","target":"T27","relation":"Prérequis"},{"source":"T26","target":"T28","relation":"Prérequis"},{"source":"T02","target":"T29","relation":"Prérequis"},{"source":"T03","target":"T29","relation":"Prérequis"},{"source":"T20","target":"T30","relation":"Prérequis"},{"source":"T23","target":"T30","relation":"Prérequis"},{"source":"T30","target":"T31","relation":"Prérequis"},{"source":"T29","target":"T31","relation":"Prérequis"},{"source":"T16","target":"T32","relation":"Prérequis"},{"source":"T02","target":"T33","relation":"Prérequis"},{"source":"T03","target":"T33","relation":"Prérequis"},{"source":"T29","target":"T33","relation":"Alternative possible"},{"source":"T33","target":"T34","relation":"Prérequis"},{"source":"T34","target":"T35","relation":"Prérequis"},{"source":"T35","target":"T36","relation":"Prérequis"},{"source":"T35","target":"T37","relation":"Prérequis"},{"source":"T31","target":"T38","relation":"Prérequis"},{"source":"T01","target":"T39","relation":"Prérequis"},{"source":"T39","target":"T40","relation":"Prérequis"},{"source":"T40","target":"T41","relation":"Prérequis"},{"source":"T41","target":"T42","relation":"Prérequis"},{"source":"T42","target":"T43","relation":"Prérequis"},{"source":"T42","target":"T44","relation":"Prérequis"},{"source":"T43","target":"T44","relation":"Alternative possible"},{"source":"T44","target":"T45","relation":"Prérequis"}],"categories":["Départ et prospection","Industrie lunaire","Automatisation et orbite","Astéroïdes","Propulsion avancée","Mars","Lanceurs"]};
+
+    let currentTheme = 'dark-tech';
+    let currentLayout = 'radial';
+    let chart = null;
+
+    function applyCSS(theme) {
+      const t = themes[theme];
+      document.body.style.background = t.background;
+      document.body.style.color = t.textPrimary;
+      document.body.style.setProperty('--border', t.borderColor);
+      const toolbar = document.getElementById('toolbar');
+      toolbar.style.background = t.toolbarBg;
+      toolbar.style.borderColor = t.borderColor;
+      const footer = document.getElementById('footer');
+      footer.style.background = t.toolbarBg;
+      footer.style.borderColor = t.borderColor;
+      footer.style.color = t.textSecondary;
+      document.documentElement.style.setProperty('--toolbar-fade', t.toolbarBg);
+      document.querySelectorAll('.btn').forEach(btn => {
+        btn.style.background = t.buttonBg;
+        btn.style.color = t.textPrimary;
+        btn.style.borderColor = t.borderColor;
+      });
+      document.querySelectorAll('.btn.active').forEach(btn => {
+        btn.style.background = t.buttonActiveBg;
+      });
+      document.querySelectorAll('.ctrl-select').forEach(sel => {
+        sel.style.background = t.buttonBg;
+        sel.style.color = t.textPrimary;
+        sel.style.borderColor = t.borderColor;
+      });
+    }
+
+    function buildOption(layoutName) {
+      const t = themes[currentTheme];
+      const layoutCfg = layouts[layoutName].echarts;
+
+      const categoryMap = {};
+      graphData.categories.forEach((cat, i) => {
+        categoryMap[cat] = i;
+      });
+
+      const tierSizes = {0:1,1:2,2:3,3:5,4:7,5:7,6:7,7:4,8:6,9:5,10:5,11:1};
+      const seriesData = graphData.nodes.map(n => {
+        const catIdx = categoryMap[n.category] !== undefined ? categoryMap[n.category] : 0;
+        const catColor = t.colors[catIdx % t.colors.length];
+        let nodeSize, fontSize, fontWeight, borderWidth, shadowBlur;
+        if (n.weight >= 70) {
+          nodeSize = Math.max(50, n.weight * 1.0 + 10);
+          fontSize = 15;
+          fontWeight = 'bold';
+          borderWidth = 3;
+          shadowBlur = 15;
+        } else if (n.weight >= 50) {
+          nodeSize = Math.max(38, n.weight * 0.7 + 10);
+          fontSize = 13;
+          fontWeight = 'bold';
+          borderWidth = 2.5;
+          shadowBlur = 8;
+        } else {
+          nodeSize = Math.max(28, n.weight * 0.6 + 10);
+          fontSize = 11;
+          fontWeight = 'normal';
+          borderWidth = 2;
+          shadowBlur = 3;
+        }
+        return {
+          id: n.id,
+          name: n.name,
+          value: n.weight,
+          category: catIdx,
+          symbolSize: nodeSize,
+          label: {
+            show: true,
+            fontSize: fontSize,
+            fontWeight: fontWeight,
+            color: t.textPrimary
+          },
+          itemStyle: {
+            color: catColor,
+            borderColor: n.weight >= 50 ? catColor : t.borderColor,
+            borderWidth: borderWidth,
+            shadowBlur: shadowBlur,
+            shadowColor: catColor
+          },
+          tooltip: {
+            formatter: function(params) {
+              const d = params.data;
+              const cat = graphData.categories[d.category] || '';
+              const linkCount = graphData.links.filter(l => String(l.source) === d.id || String(l.target) === d.id).length;
+              return '<b>' + d.name + '</b><br/>分类: ' + cat + '<br/>权重: ' + d.value + '<br/>关联数: ' + linkCount;
+            }
+          }
+        };
+      });
+
+      if (layoutName === 'radial') {
+        const rings = new Map();
+        seriesData.forEach(n => { const t=n.tier; if(!rings.has(t)) rings.set(t,[]); rings.get(t).push(n); });
+        for (const [tier, nodes] of rings) {
+          nodes.sort((a,b) => a.id.localeCompare(b.id));
+          const radius = tier === 0 ? 0 : tier * 115;
+          nodes.forEach((n,i) => { const angle=2*Math.PI*i/nodes.length-Math.PI/2; n.x=radius*Math.cos(angle); n.y=radius*Math.sin(angle); n.fixed=true; });
+        }
+      }
+
+      const seriesLinks = graphData.links.map(l => ({
+        source: String(l.source),
+        target: String(l.target),
+        lineStyle: {
+          color: t.lineColor,
+          width: 1,
+          curveness: 0.15
+        }
+      }));
+
+      return {
+        tooltip: {
+          trigger: 'item',
+          backgroundColor: t.tooltipBg,
+          borderColor: t.borderColor,
+          borderWidth: 1,
+          padding: [8, 12],
+          textStyle: { color: t.textPrimary, fontSize: 13 },
+          extraCssText: 'border-radius:8px;box-shadow:0 4px 16px rgba(0,0,0,0.3);',
+          formatter: function(params) {
+            if (params.dataType === 'node') {
+              const d = params.data;
+              const cat = graphData.categories[d.category] || '';
+              const catColor = t.colors[d.category % t.colors.length];
+              const linkCount = graphData.links.filter(l => String(l.source) === d.id || String(l.target) === d.id).length;
+              return '<span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:' + catColor + ';margin-right:6px;"></span><b>' + d.name + '</b><br/><span style="color:' + catColor + ';">' + cat + '</span><br/>权重: ' + d.value + '&nbsp;&nbsp;关联: ' + linkCount;
+            }
+            if (params.dataType === 'edge') {
+              const rel = graphData.links.find(l => String(l.source) === params.data.source && String(l.target) === params.data.target);
+              return (rel ? rel.relation : '');
+            }
+            return '';
+          }
+        },
+        legend: {
+          data: graphData.categories.map((cat, i) => ({ name: cat, itemStyle: { color: t.colors[i % t.colors.length] } })),
+          type: 'scroll',
+          orient: 'vertical',
+          textStyle: { color: t.textSecondary, fontSize: 11 },
+          top: 60,
+          right: 10,
+          selectedMode: true,
+          pageTextStyle: { color: t.textSecondary },
+          pageIconColor: t.textSecondary,
+          pageIconInactiveColor: t.borderColor
+        },
+        animationDuration: 800,
+        animationEasingUpdate: 'quinticInOut',
+        series: [{
+          type: 'graph',
+          ...layoutCfg,
+          ...(layoutName === 'radial' ? {layout:'none'} : {}),
+          data: seriesData,
+          links: seriesLinks,
+          categories: graphData.categories.map((cat, i) => ({ name: cat })),
+          emphasis: {
+            focus: 'adjacency',
+            lineStyle: { width: 3, color: t.lineHighlight },
+            itemStyle: { borderWidth: 4, shadowBlur: 20 }
+          },
+          label: { show: true, position: 'right' },
+          edgeSymbol: ['none', 'arrow'],
+          edgeSymbolSize: [4, 10],
+          lineStyle: { opacity: 0.6, curveness: 0.1 }
+        }]
+      };
+    }
+
+    function initChart() {
+      var dom = document.getElementById('chart');
+      if (!dom || dom.offsetWidth === 0 || dom.offsetHeight === 0) return false;
+      chart = echarts.init(dom);
+      updateChart();
+      window.addEventListener('resize', function() { if (chart) chart.resize(); });
+      return true;
+    }
+
+    function updateChart() {
+      if (!chart) return;
+      var option = buildOption(currentLayout);
+      chart.setOption(option, true);
+    }
+
+    function switchLayout(name) {
+      currentLayout = name;
+      document.getElementById('btnForce').classList.toggle('active', name === 'force');
+      document.getElementById('btnRadial').classList.toggle('active', name === 'radial');
+      updateChart();
+    }
+
+    function switchTheme(name) {
+      currentTheme = name;
+      applyCSS(name);
+      updateChart();
+    }
+
+    // Init
+    document.addEventListener('DOMContentLoaded', function() {
+      applyCSS(currentTheme);
+      document.getElementById('themeSelect').value = currentTheme;
+      if (!initChart()) {
+        setTimeout(function() { initChart(); switchLayout(currentLayout); }, 100);
+      } else {
+        switchLayout(currentLayout);
+      }
+    });
+  </script>
+</body>
+</html>
