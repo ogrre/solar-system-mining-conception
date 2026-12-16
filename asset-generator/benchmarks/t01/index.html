@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Benchmark T01 — Solar System Mining</title>
+<style>
+:root{color-scheme:dark;font:16px/1.5 system-ui,sans-serif;background:#0b1018;color:#e5edf8}
+body{max-width:1500px;margin:0 auto;padding:24px}h1{margin-bottom:4px}.intro,.metrics,figcaption{color:#aab8ca}.intro{max-width:1000px}
+.card{background:#121b28;border:1px solid #29384b;border-radius:12px;padding:18px;margin:22px 0}.reference{border-color:#3479bb}
+.images{display:grid;grid-template-columns:minmax(260px,2fr) minmax(150px,1fr) minmax(150px,1fr);gap:18px;align-items:start}
+figure{margin:0;text-align:center}figure img{display:block;max-width:100%;height:auto;margin:0 auto 8px;border:1px solid #35445a;background:#05080c}
+.large img{width:min(100%,520px)}.pixel64,.pixel32{width:256px;image-rendering:pixelated}.raw{display:block;width:min(100%,760px);height:auto;margin-top:12px}
+table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border-bottom:1px solid #29384b;padding:8px;text-align:left}summary{cursor:pointer;color:#a8d7ff}
+@media(max-width:850px){.images{grid-template-columns:1fr 1fr}.large{grid-column:1/-1}}
+</style></head><body>
+<h1>Benchmark T01 — comparaison locale</h1>
+<p class="intro">Les quatre rendus et la référence sont présentés à 1024, 64 et 32 px. La ligne 1024 inclut le cadre extrait; « image brute » montre le rendu ComfyUI avant cadre. Seed commune : 20261216. Aucun asset n’a été promu et le catalogue complet n’a pas été lancé.</p>
+<p><strong>Prompt :</strong> A professional AAA sci-fi real-time strategy game technology icon depicting a realistic heavy-lift orbital launch rocket lifting off from an industrial launchpad, detailed white and dark steel rocket body, bright orange engine exhaust, dramatic cinematic lighting, deep dark background, subtle electric blue accents, realistic metallic materials, strong readable silhouette, highly detailed 3D game artwork, centered composition, no text, no logo, no border, square image.</p>
+<h2>Mesures</h2><table><thead><tr><th>Essai</th><th>Durée</th><th>Pic RSS ComfyUI</th><th>Mémoire système utilisée</th><th>Étapes</th><th>Guidance</th></tr></thead><tbody><tr><th>FLUX.2 Klein Base · sans référence</th><td>22 min 02 s</td><td>2,578 Mo</td><td>19,200 Mo</td><td>20</td><td>5</td></tr><tr><th>Z-Image Turbo · sans référence</th><td>17 min 15 s</td><td>6,498 Mo</td><td>17,856 Mo</td><td>8</td><td>1</td></tr><tr><th>DreamShaper XL · sans référence</th><td>5 min 25 s</td><td>7,513 Mo</td><td>17,670 Mo</td><td>25</td><td>7.5</td></tr><tr><th>FLUX.2 Klein Base · avec référence</th><td>55 min 19 s</td><td>6,726 Mo</td><td>19,979 Mo</td><td>20</td><td>5</td></tr></tbody></table>
+<article class="card reference"><h2>Référence artistique</h2>
+      <div class="images">
+        <figure class="large"><a href="../../input/reference.png"><img src="reference/1024.png" alt="Référence artistique en 1024 px"></a><figcaption>1024 × 1024 · source originale 1254 × 1254</figcaption></figure>
+        <figure><a href="reference/64.png"><img class="pixel64" src="reference/64.png" alt="Référence en 64 px"></a><figcaption>64 × 64</figcaption></figure>
+        <figure><a href="reference/32.png"><img class="pixel32" src="reference/32.png" alt="Référence en 32 px"></a><figcaption>32 × 32</figcaption></figure>
+      </div></article><article class="card">
+              <h2>FLUX.2 Klein Base · sans référence</h2>
+              <p class="metrics">Temps : 22 min 02 s · Pic RSS ComfyUI : 2,578 Mo · Mémoire système utilisée : 19,200 Mo</p>
+              <div class="images">
+                <figure class="large"><a href="flux2-klein-base/without-reference/1024.png"><img src="flux2-klein-base/without-reference/1024.png" alt="FLUX.2 Klein Base · sans référence en 1024 px"></a><figcaption>1024 × 1024 · image finale avec cadre</figcaption></figure>
+                <figure><a href="flux2-klein-base/without-reference/64.png"><img class="pixel64" src="flux2-klein-base/without-reference/64.png" alt="FLUX.2 Klein Base · sans référence en 64 px"></a><figcaption>64 × 64</figcaption></figure>
+                <figure><a href="flux2-klein-base/without-reference/32.png"><img class="pixel32" src="flux2-klein-base/without-reference/32.png" alt="FLUX.2 Klein Base · sans référence en 32 px"></a><figcaption>32 × 32</figcaption></figure>
+              </div>
+              <details><summary>Image brute sans cadre et paramètres</summary>
+                <img class="raw" src="flux2-klein-base/without-reference/raw-1024.png" alt="Image brute sans cadre">
+                <p><a href="flux2-klein-base/without-reference/run.json">Ouvrir run.json</a> · seed 20261216 · 1024 × 1024 · euler / Flux2Scheduler · 20 étapes · guidance 5</p>
+              </details>
+            </article><article class="card">
+              <h2>Z-Image Turbo · sans référence</h2>
+              <p class="metrics">Temps : 17 min 15 s · Pic RSS ComfyUI : 6,498 Mo · Mémoire système utilisée : 17,856 Mo</p>
+              <div class="images">
+                <figure class="large"><a href="z-image-turbo/without-reference/1024.png"><img src="z-image-turbo/without-reference/1024.png" alt="Z-Image Turbo · sans référence en 1024 px"></a><figcaption>1024 × 1024 · image finale avec cadre</figcaption></figure>
+                <figure><a href="z-image-turbo/without-reference/64.png"><img class="pixel64" src="z-image-turbo/without-reference/64.png" alt="Z-Image Turbo · sans référence en 64 px"></a><figcaption>64 × 64</figcaption></figure>
+                <figure><a href="z-image-turbo/without-reference/32.png"><img class="pixel32" src="z-image-turbo/without-reference/32.png" alt="Z-Image Turbo · sans référence en 32 px"></a><figcaption>32 × 32</figcaption></figure>
+              </div>
+              <details><summary>Image brute sans cadre et paramètres</summary>
+                <img class="raw" src="z-image-turbo/without-reference/raw-1024.png" alt="Image brute sans cadre">
+                <p><a href="z-image-turbo/without-reference/run.json">Ouvrir run.json</a> · seed 20261216 · 1024 × 1024 · res_multistep / simple · 8 étapes · guidance 1</p>
+              </details>
+            </article><article class="card">
+              <h2>DreamShaper XL · sans référence</h2>
+              <p class="metrics">Temps : 5 min 25 s · Pic RSS ComfyUI : 7,513 Mo · Mémoire système utilisée : 17,670 Mo</p>
+              <div class="images">
+                <figure class="large"><a href="dreamshaper-xl/without-reference/1024.png"><img src="dreamshaper-xl/without-reference/1024.png" alt="DreamShaper XL · sans référence en 1024 px"></a><figcaption>1024 × 1024 · image finale avec cadre</figcaption></figure>
+                <figure><a href="dreamshaper-xl/without-reference/64.png"><img class="pixel64" src="dreamshaper-xl/without-reference/64.png" alt="DreamShaper XL · sans référence en 64 px"></a><figcaption>64 × 64</figcaption></figure>
+                <figure><a href="dreamshaper-xl/without-reference/32.png"><img class="pixel32" src="dreamshaper-xl/without-reference/32.png" alt="DreamShaper XL · sans référence en 32 px"></a><figcaption>32 × 32</figcaption></figure>
+              </div>
+              <details><summary>Image brute sans cadre et paramètres</summary>
+                <img class="raw" src="dreamshaper-xl/without-reference/raw-1024.png" alt="Image brute sans cadre">
+                <p><a href="dreamshaper-xl/without-reference/run.json">Ouvrir run.json</a> · seed 20261216 · 1024 × 1024 · DEIS / normal discrete sigma schedule · 25 étapes · guidance 7.5</p>
+              </details>
+            </article><article class="card">
+              <h2>FLUX.2 Klein Base · avec référence</h2>
+              <p class="metrics">Temps : 55 min 19 s · Pic RSS ComfyUI : 6,726 Mo · Mémoire système utilisée : 19,979 Mo</p>
+              <div class="images">
+                <figure class="large"><a href="flux2-klein-base/with-reference/1024.png"><img src="flux2-klein-base/with-reference/1024.png" alt="FLUX.2 Klein Base · avec référence en 1024 px"></a><figcaption>1024 × 1024 · image finale avec cadre</figcaption></figure>
+                <figure><a href="flux2-klein-base/with-reference/64.png"><img class="pixel64" src="flux2-klein-base/with-reference/64.png" alt="FLUX.2 Klein Base · avec référence en 64 px"></a><figcaption>64 × 64</figcaption></figure>
+                <figure><a href="flux2-klein-base/with-reference/32.png"><img class="pixel32" src="flux2-klein-base/with-reference/32.png" alt="FLUX.2 Klein Base · avec référence en 32 px"></a><figcaption>32 × 32</figcaption></figure>
+              </div>
+              <details><summary>Image brute sans cadre et paramètres</summary>
+                <img class="raw" src="flux2-klein-base/with-reference/raw-1024.png" alt="Image brute sans cadre">
+                <p><a href="flux2-klein-base/with-reference/run.json">Ouvrir run.json</a> · seed 20261216 · 1024 × 1024 · euler / Flux2Scheduler · 20 étapes · guidance 5</p>
+              </details>
+            </article>
+</body></html>

@@ -11,6 +11,8 @@ Jeu de gestion spatiale en ligne, solo initialement, inspiré d'OGame et Univers
 - [Inventaire structuré en JSON](docs/conception/06-inventaire-technologies-sources.json)
 - [Liste des noms en XLSX](docs/conception/06-inventaire-technologies-sources.xlsx)
 - [Proposition de catégories technologiques](docs/conception/07-proposition-categories-technologies.md)
+- [Socle de l’alpha locale](docs/conception/11-stack-alpha-locale.md)
+- [Pipeline d’illustrations et fichiers de référence](docs/conception/12-pipeline-assets.md)
 
 Les propositions de gameplay sont une version 0.1 à discuter, pas des décisions définitivement validées.
 

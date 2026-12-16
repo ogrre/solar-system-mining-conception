@@ -1,0 +1,16 @@
+ollama_url: http://127.0.0.1:11434
+ollama_model: qwen3-vl:4b
+comfyui_url: http://127.0.0.1:8188
+api_url: http://127.0.0.1:8000
+n8n_url: http://127.0.0.1:5678
+catalog: input/arbre-technologique.json
+reference: input/reference.png
+image_size: 1024
+max_attempts: 3
+backoff_seconds: 2
+request_timeout: 120
+ollama_timeout: 600
+poll_interval: 3
+frame: input/reference-frame.png
+workflow: workflows/comfyui-api.json
+database: data/tasks.sqlite3

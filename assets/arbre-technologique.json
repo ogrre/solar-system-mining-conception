@@ -1,0 +1,786 @@
+{
+  "meta": {
+    "title": "Solar System Mining — Arbre technologique",
+    "layout": "radial",
+    "theme": "dark-tech",
+    "layoutNote": "Palier radial défini par les dépendances minimales; paliers = investissement croissant proposé."
+  },
+  "nodes": [
+    {
+      "id": "T01",
+      "name": "T01 — Services de lancement",
+      "category": "Départ et prospection",
+      "weight": 60,
+      "description": "Plusieurs offres déjà qualifiées ; capacité, destination et budget limités",
+      "prerequisites": "Société créée ; disponible immédiatement",
+      "evidence": "E / S3 p. 1",
+      "tier": 0
+    },
+    {
+      "id": "T02",
+      "name": "T02 — Avionique et communications",
+      "category": "Départ et prospection",
+      "weight": 60,
+      "description": "Contrôle d'une sonde ; disponibilité des liaisons",
+      "prerequisites": "T01",
+      "evidence": "D / S5 p. 1",
+      "tier": 1
+    },
+    {
+      "id": "T03",
+      "name": "T03 — Énergie et thermique",
+      "category": "Départ et prospection",
+      "weight": 60,
+      "description": "Alimente les équipements ; énergie et chaleur limitent le débit",
+      "prerequisites": "T01",
+      "evidence": "E / S1 p. 1",
+      "tier": 1
+    },
+    {
+      "id": "T04",
+      "name": "T04 — Prospection lunaire",
+      "category": "Départ et prospection",
+      "weight": 60,
+      "description": "Carte de ressources et incertitude sur le gisement",
+      "prerequisites": "T02, T03",
+      "evidence": "E / S1 pp. 2–5",
+      "tier": 2
+    },
+    {
+      "id": "T05",
+      "name": "T05 — Installation robotique",
+      "category": "Départ et prospection",
+      "weight": 60,
+      "description": "Installer un site ; fret et qualification",
+      "prerequisites": "T04",
+      "evidence": "P / —",
+      "tier": 3
+    },
+    {
+      "id": "T06",
+      "name": "T06 — Protection et maintenance",
+      "category": "Industrie lunaire",
+      "weight": 60,
+      "description": "Tenue dans le temps ; pièces importées",
+      "prerequisites": "T05",
+      "evidence": "P / —",
+      "tier": 4
+    },
+    {
+      "id": "T07",
+      "name": "T07 — Réseau énergétique",
+      "category": "Industrie lunaire",
+      "weight": 60,
+      "description": "Production durable sous profil d'éclairement ; stockage dimensionné",
+      "prerequisites": "T03, T05",
+      "evidence": "E / S1 p. 1",
+      "tier": 4
+    },
+    {
+      "id": "T08",
+      "name": "T08 — Excavation du régolithe",
+      "category": "Industrie lunaire",
+      "weight": 60,
+      "description": "Alimente les procédés ; usure et composition",
+      "prerequisites": "T06, T07",
+      "evidence": "E / S1 pp. 4–9",
+      "tier": 5
+    },
+    {
+      "id": "T09",
+      "name": "T09 — Extraction de glace",
+      "category": "Industrie lunaire",
+      "weight": 60,
+      "description": "Eau brute ; ressource locale et chaleur nécessaires",
+      "prerequisites": "T08, gisement glacé confirmé",
+      "evidence": "D / S1 pp. 4–5",
+      "tier": 6
+    },
+    {
+      "id": "T10",
+      "name": "T10 — Purification de l’eau",
+      "category": "Industrie lunaire",
+      "weight": 60,
+      "description": "Eau utilisable ou vendable ; qualité et capacité",
+      "prerequisites": "T09",
+      "evidence": "E / S1 pp. 4–5",
+      "tier": 7
+    },
+    {
+      "id": "T11",
+      "name": "T11 — Électrolyse de l’eau",
+      "category": "Industrie lunaire",
+      "weight": 60,
+      "description": "Oxygène et hydrogène ; consommation d'eau et d'énergie",
+      "prerequisites": "T10",
+      "evidence": "D / S1 p. 4",
+      "tier": 8
+    },
+    {
+      "id": "T12",
+      "name": "T12 — Réduction par hydrogène",
+      "category": "Industrie lunaire",
+      "weight": 60,
+      "description": "Eau intermédiaire puis récupération d'oxygène ; recyclage du réactif",
+      "prerequisites": "T08, hydrogène importé OU T11",
+      "evidence": "D / S1 pp. 4–7",
+      "tier": 8
+    },
+    {
+      "id": "T13",
+      "name": "T13 — Électrolyse du régolithe",
+      "category": "Industrie lunaire",
+      "weight": 60,
+      "description": "Oxygène et produits métalliques ; haute température et tenue des matériaux",
+      "prerequisites": "T08, énergie haute puissance qualifiée",
+      "evidence": "D / S1 pp. 6–7",
+      "tier": 8
+    },
+    {
+      "id": "T14",
+      "name": "T14 — Réduction carbothermique",
+      "category": "Industrie lunaire",
+      "weight": 60,
+      "description": "Autre filière d'oxygène ; réactifs et chaleur",
+      "prerequisites": "T08, réactifs carbonés importés",
+      "evidence": "D / S1 p. 7",
+      "tier": 8
+    },
+    {
+      "id": "T15",
+      "name": "T15 — Stockage d’oxygène",
+      "category": "Industrie lunaire",
+      "weight": 60,
+      "description": "Lot livré conforme ; purification, stockage et contrôle qualité",
+      "prerequisites": "T11 OU T12 OU T13 OU T14",
+      "evidence": "E / S1 pp. 6–7",
+      "tier": 9
+    },
+    {
+      "id": "T16",
+      "name": "T16 — Cryogénie et transfert",
+      "category": "Industrie lunaire",
+      "weight": 60,
+      "description": "Ravitaillement ; refroidissement, pertes et interfaces",
+      "prerequisites": "T15, T07",
+      "evidence": "E / S3 p. 1",
+      "tier": 10
+    },
+    {
+      "id": "T17",
+      "name": "T17 — Construction par frittage",
+      "category": "Industrie lunaire",
+      "weight": 60,
+      "description": "Surfaces et éléments locaux ; qualification mécanique",
+      "prerequisites": "T08",
+      "evidence": "D / S1 pp. 8–9",
+      "tier": 6
+    },
+    {
+      "id": "T18",
+      "name": "T18 — Valorisation des métaux",
+      "category": "Industrie lunaire",
+      "weight": 60,
+      "description": "Matière utilisable ; séparation et qualité à démontrer",
+      "prerequisites": "T13",
+      "evidence": "E / S1 pp. 6–7",
+      "tier": 9
+    },
+    {
+      "id": "T19",
+      "name": "T19 — Atelier de pièces",
+      "category": "Industrie lunaire",
+      "weight": 60,
+      "description": "Réduit certaines importations ; pas d'électronique produite localement",
+      "prerequisites": "T17, T18",
+      "evidence": "E / S1 p. 1",
+      "tier": 10
+    },
+    {
+      "id": "T20",
+      "name": "T20 — Diagnostic embarqué",
+      "category": "Automatisation et orbite",
+      "weight": 60,
+      "description": "Détection de défauts ; calcul, capteurs et validation",
+      "prerequisites": "T02, T06",
+      "evidence": "E / S5, S7 p. 1",
+      "tier": 4
+    },
+    {
+      "id": "T21",
+      "name": "T21 — Autonomie supervisée",
+      "category": "Automatisation et orbite",
+      "weight": 60,
+      "description": "Moins d'interventions ; limites de sûreté et d'énergie",
+      "prerequisites": "T20",
+      "evidence": "E / S7 p. 1",
+      "tier": 5
+    },
+    {
+      "id": "T22",
+      "name": "T22 — Coordination de robots",
+      "category": "Automatisation et orbite",
+      "weight": 60,
+      "description": "Plusieurs unités coopèrent ; communications et pannes communes",
+      "prerequisites": "T21",
+      "evidence": "E / S8 p. 1",
+      "tier": 6
+    },
+    {
+      "id": "T23",
+      "name": "T23 — Interfaces orbitales",
+      "category": "Automatisation et orbite",
+      "weight": 60,
+      "description": "Modules compatibles ; qualification des connexions",
+      "prerequisites": "T02",
+      "evidence": "D / S6 p. 1",
+      "tier": 2
+    },
+    {
+      "id": "T24",
+      "name": "T24 — Assemblage et dépôt orbital",
+      "category": "Automatisation et orbite",
+      "weight": 60,
+      "description": "Réseau logistique ; chantier et entretien",
+      "prerequisites": "T23, T16",
+      "evidence": "E / S6, S3 p. 1",
+      "tier": 11
+    },
+    {
+      "id": "T25",
+      "name": "T25 — Prospection d’astéroïdes",
+      "category": "Astéroïdes",
+      "weight": 60,
+      "description": "Choix de cible et estimation des ressources",
+      "prerequisites": "T02, T03",
+      "evidence": "P / —",
+      "tier": 3
+    },
+    {
+      "id": "T26",
+      "name": "T26 — Collecte en faible gravité",
+      "category": "Astéroïdes",
+      "weight": 60,
+      "description": "Matière confinée ; forces de réaction et poussière",
+      "prerequisites": "T25, T21",
+      "evidence": "P / —",
+      "tier": 6
+    },
+    {
+      "id": "T27",
+      "name": "T27 — Volatils astéroïdaux",
+      "category": "Astéroïdes",
+      "weight": 60,
+      "description": "Eau pour clients spatiaux ; composition variable",
+      "prerequisites": "T26, cible adaptée",
+      "evidence": "P / —",
+      "tier": 7
+    },
+    {
+      "id": "T28",
+      "name": "T28 — Métaux astéroïdaux",
+      "category": "Astéroïdes",
+      "weight": 60,
+      "description": "Produits métalliques ; marché et coût du retour à établir",
+      "prerequisites": "T26, cible adaptée",
+      "evidence": "P / —",
+      "tier": 7
+    },
+    {
+      "id": "T29",
+      "name": "T29 — Fret électrique solaire",
+      "category": "Propulsion avancée",
+      "weight": 60,
+      "description": "Transport économe en ergols ; puissance et durée limitantes",
+      "prerequisites": "T02, T03",
+      "evidence": "P / —",
+      "tier": 3
+    },
+    {
+      "id": "T30",
+      "name": "T30 — Fission et radiateurs",
+      "category": "Propulsion avancée",
+      "weight": 60,
+      "description": "Puissance indépendante de l'éclairement ; masse et refroidissement",
+      "prerequisites": "T20, T23",
+      "evidence": "E / S4 p. 1",
+      "tier": 6
+    },
+    {
+      "id": "T31",
+      "name": "T31 — Propulsion nucléaire électrique",
+      "category": "Propulsion avancée",
+      "weight": 60,
+      "description": "Missions énergivores ; faible accélération et masse système",
+      "prerequisites": "T30, propulsion électrique qualifiée (T29)",
+      "evidence": "E / S4 p. 1",
+      "tier": 8
+    },
+    {
+      "id": "T32",
+      "name": "T32 — Propulsion nucléaire thermique",
+      "category": "Propulsion avancée",
+      "weight": 60,
+      "description": "Forte poussée ; hydrogène, protections et essais dédiés",
+      "prerequisites": "T16, réacteur propulsif spécifiquement qualifié",
+      "evidence": "E / S4 p. 1",
+      "tier": 8
+    },
+    {
+      "id": "T33",
+      "name": "T33 — Fret et reconnaissance Mars",
+      "category": "Mars",
+      "weight": 60,
+      "description": "Déployer une mission préparatoire ; fenêtre et atterrissage",
+      "prerequisites": "T02, T03, transport martien acheté OU T29",
+      "evidence": "P / —",
+      "tier": 4
+    },
+    {
+      "id": "T34",
+      "name": "T34 — Eau et oxygène sur Mars",
+      "category": "Mars",
+      "weight": 60,
+      "description": "Production locale ; gisement et procédé spécifiques à valider",
+      "prerequisites": "T33, énergie locale qualifiée",
+      "evidence": "P / —",
+      "tier": 7
+    },
+    {
+      "id": "T35",
+      "name": "T35 — Habitat et support-vie",
+      "category": "Mars",
+      "weight": 60,
+      "description": "Présence humaine ; secours, recyclage et réserves",
+      "prerequisites": "T34, systèmes habités importés et qualifiés",
+      "evidence": "P / S2 à dépouiller",
+      "tier": 8
+    },
+    {
+      "id": "T36",
+      "name": "T36 — Agriculture contrôlée",
+      "category": "Mars",
+      "weight": 60,
+      "description": "Réduction d'une partie du fret alimentaire ; eau, lumière et nutriments",
+      "prerequisites": "T35",
+      "evidence": "P / —",
+      "tier": 9
+    },
+    {
+      "id": "T37",
+      "name": "T37 — Industrie martienne",
+      "category": "Mars",
+      "weight": 60,
+      "description": "Extension de colonie ; dépendances terrestres persistantes",
+      "prerequisites": "T35, atelier adapté qualifié",
+      "evidence": "P / —",
+      "tier": 10
+    },
+    {
+      "id": "T38",
+      "name": "T38 — Propulsion à fusion",
+      "category": "Propulsion avancée",
+      "weight": 60,
+      "description": "Extension très lointaine ; masse, chaleur et confinement",
+      "prerequisites": "T31, démonstrateur à bilan système positif",
+      "evidence": "F / S4 p. 1",
+      "tier": 10
+    },
+    {
+      "id": "T39",
+      "name": "T39 — Intégration de lanceurs",
+      "category": "Lanceurs",
+      "weight": 60,
+      "description": "Concevoir sa gamme ; interfaces et compétences",
+      "prerequisites": "T01, bureau d'études et composants achetés qualifiés",
+      "evidence": "P / —",
+      "tier": 2
+    },
+    {
+      "id": "T40",
+      "name": "T40 — Qualification moteurs et structures",
+      "category": "Lanceurs",
+      "weight": 60,
+      "description": "Maîtrise industrielle ; essais, matériaux et contrôle qualité",
+      "prerequisites": "T39, bancs d'essai financés",
+      "evidence": "E / S3 p. 1 ; progression proposée",
+      "tier": 4
+    },
+    {
+      "id": "T41",
+      "name": "T41 — Usine de fusées",
+      "category": "Lanceurs",
+      "weight": 60,
+      "description": "Produire des lanceurs ; cadence, travail et fonds immobilisés",
+      "prerequisites": "T40, usine construite et approvisionnée",
+      "evidence": "P / —",
+      "tier": 6
+    },
+    {
+      "id": "T42",
+      "name": "T42 — Qualification en vol",
+      "category": "Lanceurs",
+      "weight": 60,
+      "description": "Démontrer la capacité ; campagnes d'essais et coût des vols",
+      "prerequisites": "T41, pas de tir compatible loué, équipe d'opérations",
+      "evidence": "P / —",
+      "tier": 8
+    },
+    {
+      "id": "T43",
+      "name": "T43 — Acquisition d’un pas de tir",
+      "category": "Lanceurs",
+      "weight": 60,
+      "description": "Infrastructure propre ; maintenance, compatibilité et cadence",
+      "prerequisites": "T42, site acquis et moyens sol qualifiés",
+      "evidence": "P / —",
+      "tier": 9
+    },
+    {
+      "id": "T44",
+      "name": "T44 — Lancements commerciaux",
+      "category": "Lanceurs",
+      "weight": 60,
+      "description": "Lancer ses charges et vendre du fret ; coûts complets et demande limitée",
+      "prerequisites": "T42, pas de tir loué OU T43",
+      "evidence": "P / —",
+      "tier": 9
+    },
+    {
+      "id": "T45",
+      "name": "T45 — Récupération et réutilisation",
+      "category": "Lanceurs",
+      "weight": 60,
+      "description": "Réutilisation ; inspection, durée de vie et délai de remise en état",
+      "prerequisites": "T44, systèmes de récupération qualifiés et atelier adapté",
+      "evidence": "E / S3 p. 1 ; progression proposée",
+      "tier": 10
+    }
+  ],
+  "links": [
+    {
+      "source": "T01",
+      "target": "T02",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T01",
+      "target": "T03",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T02",
+      "target": "T04",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T03",
+      "target": "T04",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T04",
+      "target": "T05",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T05",
+      "target": "T06",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T03",
+      "target": "T07",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T05",
+      "target": "T07",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T06",
+      "target": "T08",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T07",
+      "target": "T08",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T08",
+      "target": "T09",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T09",
+      "target": "T10",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T10",
+      "target": "T11",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T08",
+      "target": "T12",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T11",
+      "target": "T12",
+      "relation": "Alternative possible"
+    },
+    {
+      "source": "T08",
+      "target": "T13",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T08",
+      "target": "T14",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T11",
+      "target": "T15",
+      "relation": "Alternative possible"
+    },
+    {
+      "source": "T12",
+      "target": "T15",
+      "relation": "Alternative possible"
+    },
+    {
+      "source": "T13",
+      "target": "T15",
+      "relation": "Alternative possible"
+    },
+    {
+      "source": "T14",
+      "target": "T15",
+      "relation": "Alternative possible"
+    },
+    {
+      "source": "T15",
+      "target": "T16",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T07",
+      "target": "T16",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T08",
+      "target": "T17",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T13",
+      "target": "T18",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T17",
+      "target": "T19",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T18",
+      "target": "T19",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T02",
+      "target": "T20",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T06",
+      "target": "T20",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T20",
+      "target": "T21",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T21",
+      "target": "T22",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T02",
+      "target": "T23",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T23",
+      "target": "T24",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T16",
+      "target": "T24",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T02",
+      "target": "T25",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T03",
+      "target": "T25",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T25",
+      "target": "T26",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T21",
+      "target": "T26",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T26",
+      "target": "T27",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T26",
+      "target": "T28",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T02",
+      "target": "T29",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T03",
+      "target": "T29",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T20",
+      "target": "T30",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T23",
+      "target": "T30",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T30",
+      "target": "T31",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T29",
+      "target": "T31",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T16",
+      "target": "T32",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T02",
+      "target": "T33",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T03",
+      "target": "T33",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T29",
+      "target": "T33",
+      "relation": "Alternative possible"
+    },
+    {
+      "source": "T33",
+      "target": "T34",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T34",
+      "target": "T35",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T35",
+      "target": "T36",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T35",
+      "target": "T37",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T31",
+      "target": "T38",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T01",
+      "target": "T39",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T39",
+      "target": "T40",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T40",
+      "target": "T41",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T41",
+      "target": "T42",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T42",
+      "target": "T43",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T42",
+      "target": "T44",
+      "relation": "Prérequis"
+    },
+    {
+      "source": "T43",
+      "target": "T44",
+      "relation": "Alternative possible"
+    },
+    {
+      "source": "T44",
+      "target": "T45",
+      "relation": "Prérequis"
+    }
+  ],
+  "categories": [
+    "Départ et prospection",
+    "Industrie lunaire",
+    "Automatisation et orbite",
+    "Astéroïdes",
+    "Propulsion avancée",
+    "Mars",
+    "Lanceurs"
+  ]
+}

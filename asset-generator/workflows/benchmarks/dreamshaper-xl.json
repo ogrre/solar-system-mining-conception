@@ -1,0 +1,9 @@
+{
+  "1": {"class_type":"DiffusersLoader","inputs":{"model_path":"dreamshaper-xl-1-0"}},
+  "2": {"class_type":"CLIPTextEncode","inputs":{"clip":["1",1],"text":"REPLACE_PROMPT"}},
+  "3": {"class_type":"CLIPTextEncode","inputs":{"clip":["1",1],"text":"text, logo, watermark, frame, border, blurry, noisy, deformed object, duplicated object, abstract hologram, monochrome blue filter"}},
+  "4": {"class_type":"EmptyLatentImage","inputs":{"width":1024,"height":1024,"batch_size":1}},
+  "5": {"class_type":"KSampler","inputs":{"model":["1",0],"seed":20261216,"steps":25,"cfg":7.5,"sampler_name":"deis","scheduler":"normal","positive":["2",0],"negative":["3",0],"latent_image":["4",0],"denoise":1}},
+  "6": {"class_type":"VAEDecode","inputs":{"samples":["5",0],"vae":["1",2]}},
+  "7": {"class_type":"SaveImage","inputs":{"images":["6",0],"filename_prefix":"ssm_benchmark_dreamshaper"}}
+}

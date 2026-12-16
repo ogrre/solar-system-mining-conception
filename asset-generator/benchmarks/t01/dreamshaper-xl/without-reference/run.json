@@ -1,0 +1,131 @@
+{
+  "asset_id": "T01",
+  "model_key": "dreamshaper-xl",
+  "model_source": {
+    "display_name": "DreamShaper XL 1.0",
+    "upstream_repo": "Lykon/dreamshaper-xl-1-0",
+    "revision": "41e6644",
+    "license": "OpenRAIL++; SDXL-derived restrictions apply"
+  },
+  "weight_files": [
+    {
+      "path": "models/diffusers/dreamshaper-xl-1-0/unet/diffusion_pytorch_model.fp16.safetensors",
+      "bytes": 5135149760,
+      "sha256": "e1a0a04cfaf2e1955417587369355fb7b7590375480b25591ec84a9ec2aeb0d2"
+    },
+    {
+      "path": "models/diffusers/dreamshaper-xl-1-0/text_encoder/model.fp16.safetensors",
+      "bytes": 246144152,
+      "sha256": "660c6f5b1abae9dc498ac2d21e1347d2abdb0cf6c0c0c8576cd796491d9a6cdd"
+    },
+    {
+      "path": "models/diffusers/dreamshaper-xl-1-0/text_encoder_2/model.fp16.safetensors",
+      "bytes": 1389382176,
+      "sha256": "ec310df2af79c318e24d20511b601a591ca8cd4f1fce1d8dff822a356bcdb1f4"
+    },
+    {
+      "path": "models/diffusers/dreamshaper-xl-1-0/vae/diffusion_pytorch_model.fp16.safetensors",
+      "bytes": 313615452,
+      "sha256": "13d8982a399565dd8fb3fbb4c3f534c720ee84a0eea03b25d797d2981ee54876"
+    }
+  ],
+  "comfyui_revision": "c5296d65ddca51fbef3d1dc226f47e720ab8a110",
+  "comfyui_version": "v0.49.0-14-gc5296d65d",
+  "comfyui_log_runtime_evidence": [
+    "\u001b[32m[INFO]\u001b[0m Device: mps",
+    "\u001b[32m[INFO]\u001b[0m VAE load device: mps, offload device: cpu, dtype: torch.float16",
+    "\u001b[32m[INFO]\u001b[0m model weight dtype torch.bfloat16, manual cast: None",
+    "\u001b[32m[INFO]\u001b[0m VAE load device: mps, offload device: cpu, dtype: torch.bfloat16",
+    "\u001b[32m[INFO]\u001b[0m model weight dtype torch.bfloat16, manual cast: None",
+    "\u001b[32m[INFO]\u001b[0m model weight dtype torch.float16, manual cast: None",
+    "\u001b[32m[INFO]\u001b[0m VAE load device: mps, offload device: cpu, dtype: torch.bfloat16"
+  ],
+  "workflow_sha256": "bce037364fb17ff53d6969c3699bb4ccdd79e07a960228b4510244b318707b33",
+  "comfyui_system_stats": {
+    "system": {
+      "os": "darwin",
+      "ram_total": 25769803776,
+      "ram_free": 3765387264,
+      "comfyui_version": "0.49.0",
+      "required_frontend_version": "1.61.21",
+      "installed_templates_version": "0.11.138",
+      "required_templates_version": "0.11.138",
+      "comfy_package_versions": [
+        {
+          "name": "comfyui-frontend-package",
+          "installed": "1.61.21",
+          "required": "1.61.21"
+        },
+        {
+          "name": "comfyui-workflow-templates",
+          "installed": "0.11.138",
+          "required": "0.11.138"
+        },
+        {
+          "name": "comfyui-embedded-docs",
+          "installed": "0.5.20",
+          "required": "0.5.20"
+        },
+        {
+          "name": "comfy-aimdo",
+          "installed": "0.6.2",
+          "required": "0.6.2"
+        },
+        {
+          "name": "comfy-kitchen",
+          "installed": "0.2.44",
+          "required": "0.2.44"
+        }
+      ],
+      "python_version": "3.12.12 (main, Dec  9 2025, 19:05:33) [Clang 21.1.4 ]",
+      "pytorch_version": "2.7.1",
+      "embedded_python": false,
+      "deploy_environment": "local-git",
+      "argv": [
+        "main.py",
+        "--listen",
+        "127.0.0.1"
+      ]
+    },
+    "devices": [
+      {
+        "name": "mps",
+        "type": "mps",
+        "index": null,
+        "vram_total": 25769803776,
+        "vram_free": 3765387264,
+        "torch_vram_total": 25769803776,
+        "torch_vram_free": 3765387264
+      }
+    ]
+  },
+  "workflow": {
+    "model": "DreamShaper XL 1.0",
+    "precision": "FP16 model/encoder/VAE weights",
+    "quantization": "none",
+    "vae": "official DreamShaper XL VAE",
+    "text_encoder": "official SDXL CLIP-L + OpenCLIP bigG",
+    "sampler": "DEIS",
+    "scheduler": "normal discrete sigma schedule",
+    "steps": 25,
+    "guidance": 7.5,
+    "denoise": 1,
+    "reference_conditioning": "not used"
+  },
+  "prompt": "A professional AAA sci-fi real-time strategy game technology icon depicting a realistic heavy-lift orbital launch rocket lifting off from an industrial launchpad, detailed white and dark steel rocket body, bright orange engine exhaust, dramatic cinematic lighting, deep dark background, subtle electric blue accents, realistic metallic materials, strong readable silhouette, highly detailed 3D game artwork, centered composition, no text, no logo, no border, square image.",
+  "seed": 20261216,
+  "width": 1024,
+  "height": 1024,
+  "reference_path": null,
+  "reference_sha256": null,
+  "started_at_utc": "2026-12-16T22:12:53.875049+00:00",
+  "elapsed_seconds": 325.11,
+  "peak_comfyui_process_rss_mb": 7513.0,
+  "peak_system_used_mb": 17670.2,
+  "output_files": {
+    "raw_1024": "raw-1024.png",
+    "framed_1024": "1024.png",
+    "64": "64.png",
+    "32": "32.png"
+  }
+}

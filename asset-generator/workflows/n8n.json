@@ -1,0 +1,21 @@
+{
+  "name": "SSM Local Asset Generation",
+  "nodes": [
+    {"parameters": {}, "id":"manual", "name":"Manual Trigger", "type":"n8n-nodes-base.manualTrigger", "typeVersion":1, "position":[240,180]},
+    {"parameters":{"httpMethod":"POST","path":"ssm-assets/generate","responseMode":"onReceived","options":{}}, "id":"webhook", "name":"Webhook Trigger", "type":"n8n-nodes-base.webhook", "typeVersion":2, "position":[240,360], "webhookId":"ssm-local-assets-generate"},
+    {"parameters":{"method":"POST","url":"={{ ($env.SSM_ASSET_API_URL || 'http://host.docker.internal:8000') + '/generate' }}","sendBody":true,"specifyBody":"json","jsonBody":"={{ JSON.stringify({ids: $json.body?.ids || $json.ids || null, force: $json.body?.force || false}) }}","options":{"timeout":30000}}, "id":"enqueue","name":"Validate and enqueue catalog", "type":"n8n-nodes-base.httpRequest", "typeVersion":4.2, "position":[520,270]},
+    {"parameters":{"amount":15,"unit":"seconds"}, "id":"wait","name":"Wait for one-image queue", "type":"n8n-nodes-base.wait", "typeVersion":1.1, "position":[760,270]},
+    {"parameters":{"url":"={{ ($env.SSM_ASSET_API_URL || 'http://host.docker.internal:8000') + '/status' }}","options":{"timeout":10000}}, "id":"status","name":"Read SQLite job status", "type":"n8n-nodes-base.httpRequest", "typeVersion":4.2, "position":[980,270]},
+    {"parameters":{"conditions":{"options":{"caseSensitive":true,"leftValue":"","typeValidation":"strict"},"conditions":[{"id":"done","leftValue":"={{ $json.running }}","rightValue":true,"operator":{"type":"boolean","operation":"true","singleValue":true}}],"combinator":"and"}}, "id":"running","name":"More assets in queue?", "type":"n8n-nodes-base.if", "typeVersion":2.2, "position":[1200,270]},
+    {"parameters":{"url":"={{ ($env.SSM_ASSET_API_URL || 'http://host.docker.internal:8000') + '/manifest' }}","options":{"timeout":10000}}, "id":"report","name":"Final manifest report", "type":"n8n-nodes-base.httpRequest", "typeVersion":4.2, "position":[1440,390]}
+  ],
+  "connections": {
+    "Manual Trigger":{"main":[[{"node":"Validate and enqueue catalog","type":"main","index":0}]]},
+    "Webhook Trigger":{"main":[[{"node":"Validate and enqueue catalog","type":"main","index":0}]]},
+    "Validate and enqueue catalog":{"main":[[{"node":"Wait for one-image queue","type":"main","index":0}]]},
+    "Wait for one-image queue":{"main":[[{"node":"Read SQLite job status","type":"main","index":0}]]},
+    "Read SQLite job status":{"main":[[{"node":"More assets in queue?","type":"main","index":0}]]},
+    "More assets in queue?":{"main":[[{"node":"Wait for one-image queue","type":"main","index":0}],[{"node":"Final manifest report","type":"main","index":0}]]}
+  },
+  "active":false,"settings":{"executionOrder":"v1"},"versionId":"1","meta":{"templateCredsSetupCompleted":true},"tags":[]
+}
