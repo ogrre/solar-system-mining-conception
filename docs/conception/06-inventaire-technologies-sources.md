@@ -2,7 +2,7 @@
 
 Version de travail — inventaire établi par dépouillement du texte extrait de tous les PDF présents dans `datasource/`. Ce document recense des technologies, procédés, architectures et systèmes explicitement présentés ; il ne constitue pas encore l’arbre du jeu. Les technologies inventées seront ajoutées dans un inventaire séparé ultérieurement.
 
-Entrées : **148**. Mise à jour du 14 décembre 2026 : affectation v0.1 d’une catégorie principale et d’une sous-catégorie à chaque entrée, sans attribution de palier. Les répétitions documentaires sont conservées afin de préserver la traçabilité ; elles ne représentent pas nécessairement des recherches distinctes dans l’arbre. Les pages sont les numéros de page PDF (repères `PDF PAGE`), et non toujours la pagination imprimée. Une plage ou une page large signale un passage à vérifier au moment de la fiche détaillée. Les appellations commerciales et les concepts de programme sont consignés comme source documentaire, sans implication d’approbation ni de disponibilité commerciale.
+Entrées : **149**. Mise à jour du 14 décembre 2026 : affectation v0.1 d’une catégorie principale et d’une sous-catégorie à chaque entrée, sans attribution de palier. Les répétitions documentaires sont conservées afin de préserver la traçabilité ; elles ne représentent pas nécessairement des recherches distinctes dans l’arbre. Les pages sont les numéros de page PDF (repères `PDF PAGE`), et non toujours la pagination imprimée. Une plage ou une page large signale un passage à vérifier au moment de la fiche détaillée. Les appellations commerciales et les concepts de programme sont consignés comme source documentaire, sans implication d’approbation ni de disponibilité commerciale.
 
 ## Sources dépouillées
 
@@ -16,6 +16,9 @@ Entrées : **148**. Mise à jour du 14 décembre 2026 : affectation v0.1 d’une
 - `SSDS SmallSat 2026-STRIVES-corrected2.pdf`
 - `research.1349.pdf`
 - `IAC2025_OPAL_article_author_version.pdf`
+- `1-s2.0-S0263876226005642-main.pdf`
+- `2608.21358v1.pdf`
+- `s41526-026-00567-3.pdf`
 
 La capture `datasource/arbre technologique.png` est un prototype de dépendances, pas une source technique. La notice HTML associée au PDF nucléaire a été supprimée : elle ne constituait pas une source indépendante.
 
@@ -177,3 +180,4 @@ La capture `datasource/arbre technologique.png` est un prototype de dépendances
 Les PDF de revue et le guide de 237 pages couvrent de nombreuses variantes, études de cas, composants et concepts. Cet inventaire vise l’exhaustivité des **technologies et systèmes nommés comme sujets techniques**, mais ne convertit pas chaque matériau, paramètre de conception, mission historique, produit commercial ou acronyme bibliographique en technologie. Le NASA Small Spacecraft & Distributed Systems est un support de présentation : le texte extrait ne récupère pas toutes les informations des illustrations. Les références aux chapitres NASA et à certaines pages du document d’architecture devront être raffinées avant publication marketing.
 
 La mention d’une technologie dans une revue ou une architecture ne démontre ni maturité industrielle, ni performance validée, ni droit d’usage d’une marque. Avant tout texte marketing, vérifier le passage source, le statut (proposé, prototype, démontré, opérationnel), les droits de citation et les conditions de réutilisation. Ne pas reprendre des marques de produits comme nom de technologie du jeu.
+| 149 | Bio-lixiviation microbienne de matériau astéroïdal en microgravité | Expérience BioAsteroid : cultures microbiennes utilisées pour lixivier des éléments d’un matériau météoritique L-chondrite à bord de l’ISS. Preuve de concept expérimentale ; rendement variable et aucune rentabilité industrielle démontrée. | Extraction, ISRU et matériaux | Extraction biologique et biomining | `s41526-026-00567-3.pdf` | 4–9 | Démonstration expérimentale en microgravité (preuve de concept ; pas une capacité commerciale) |

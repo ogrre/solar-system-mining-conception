@@ -1,14 +1,14 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "title": "Inventaire des technologies présentées dans les sources",
   "language": "fr",
   "scope": {
     "source_directory": "datasource/",
-    "technology_count": 148,
-    "organization": "flat_inventory",
-    "categories_assigned": false,
+    "technology_count": 149,
+    "organization": "primary_category_and_subcategory",
+    "categories_assigned": true,
     "tiers_assigned": false,
-    "note": "Les technologies ne sont pas encore regroupées par catégorie ni par palier. Ces choix seront faits après validation utilisateur."
+    "note": "Chaque entrée possède une catégorie principale et une sous-catégorie selon la classification v0.1 de docs/conception/07-proposition-categories-technologies.md. Aucun palier n’est attribué. Les répétitions documentaires sont conservées comme entrées distinctes ; elles ne sont pas encore fusionnées en technologies de recherche uniques."
   },
   "technologies": [
     {
@@ -21,7 +21,11 @@
           "pdf_pages": "27–30"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-03",
+      "category": "Énergie et gestion thermique",
+      "subcategory_id": "CAT-03-03",
+      "subcategory": "Transmission et distribution de puissance"
     },
     {
       "id": "TECH-002",
@@ -33,7 +37,11 @@
           "pdf_pages": "29–30"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-03",
+      "category": "Énergie et gestion thermique",
+      "subcategory_id": "CAT-03-03",
+      "subcategory": "Transmission et distribution de puissance"
     },
     {
       "id": "TECH-003",
@@ -45,7 +53,11 @@
           "pdf_pages": "29–31"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-03",
+      "category": "Énergie et gestion thermique",
+      "subcategory_id": "CAT-03-03",
+      "subcategory": "Transmission et distribution de puissance"
     },
     {
       "id": "TECH-004",
@@ -57,7 +69,11 @@
           "pdf_pages": "33–35"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-03",
+      "category": "Énergie et gestion thermique",
+      "subcategory_id": "CAT-03-03",
+      "subcategory": "Transmission et distribution de puissance"
     },
     {
       "id": "TECH-005",
@@ -69,7 +85,11 @@
           "pdf_pages": "33–35"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-03",
+      "category": "Énergie et gestion thermique",
+      "subcategory_id": "CAT-03-01",
+      "subcategory": "Production et conversion énergétique"
     },
     {
       "id": "TECH-006",
@@ -81,7 +101,11 @@
           "pdf_pages": "35"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-03",
+      "category": "Énergie et gestion thermique",
+      "subcategory_id": "CAT-03-02",
+      "subcategory": "Stockage énergétique"
     },
     {
       "id": "TECH-007",
@@ -93,7 +117,11 @@
           "pdf_pages": "36, 124–125"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-03",
+      "category": "Énergie et gestion thermique",
+      "subcategory_id": "CAT-03-03",
+      "subcategory": "Transmission et distribution de puissance"
     },
     {
       "id": "TECH-008",
@@ -105,7 +133,11 @@
           "pdf_pages": "29–36, 123–124"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-03",
+      "category": "Énergie et gestion thermique",
+      "subcategory_id": "CAT-03-01",
+      "subcategory": "Production et conversion énergétique"
     },
     {
       "id": "TECH-009",
@@ -117,7 +149,11 @@
           "pdf_pages": "29–36"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-03",
+      "category": "Énergie et gestion thermique",
+      "subcategory_id": "CAT-03-01",
+      "subcategory": "Production et conversion énergétique"
     },
     {
       "id": "TECH-010",
@@ -129,7 +165,11 @@
           "pdf_pages": "39–44"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-05",
+      "category": "Extraction, ISRU et matériaux",
+      "subcategory_id": "CAT-05-03",
+      "subcategory": "Extraction d’oxygène et procédés chimiques"
     },
     {
       "id": "TECH-011",
@@ -141,7 +181,11 @@
           "pdf_pages": "40–42"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-05",
+      "category": "Extraction, ISRU et matériaux",
+      "subcategory_id": "CAT-05-03",
+      "subcategory": "Extraction d’oxygène et procédés chimiques"
     },
     {
       "id": "TECH-012",
@@ -153,7 +197,11 @@
           "pdf_pages": "39, 45"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-05",
+      "category": "Extraction, ISRU et matériaux",
+      "subcategory_id": "CAT-05-03",
+      "subcategory": "Extraction d’oxygène et procédés chimiques"
     },
     {
       "id": "TECH-013",
@@ -165,7 +213,11 @@
           "pdf_pages": "42–44"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-05",
+      "category": "Extraction, ISRU et matériaux",
+      "subcategory_id": "CAT-05-03",
+      "subcategory": "Extraction d’oxygène et procédés chimiques"
     },
     {
       "id": "TECH-014",
@@ -177,7 +229,11 @@
           "pdf_pages": "20–22, 45–55"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-05",
+      "category": "Extraction, ISRU et matériaux",
+      "subcategory_id": "CAT-05-05",
+      "subcategory": "Recyclage et valorisation de coproduits"
     },
     {
       "id": "TECH-015",
@@ -189,7 +245,11 @@
           "pdf_pages": "57–71"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-05",
+      "category": "Extraction, ISRU et matériaux",
+      "subcategory_id": "CAT-05-04",
+      "subcategory": "Métallurgie et raffinage"
     },
     {
       "id": "TECH-016",
@@ -201,7 +261,11 @@
           "pdf_pages": "57–71"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-05",
+      "category": "Extraction, ISRU et matériaux",
+      "subcategory_id": "CAT-05-04",
+      "subcategory": "Métallurgie et raffinage"
     },
     {
       "id": "TECH-017",
@@ -213,7 +277,11 @@
           "pdf_pages": "20, 57–71"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-05",
+      "category": "Extraction, ISRU et matériaux",
+      "subcategory_id": "CAT-05-05",
+      "subcategory": "Recyclage et valorisation de coproduits"
     },
     {
       "id": "TECH-018",
@@ -225,7 +293,11 @@
           "pdf_pages": "71–80"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-02",
+      "category": "Systèmes numériques, communications et IA",
+      "subcategory_id": "CAT-02-01",
+      "subcategory": "Communications et réseaux"
     },
     {
       "id": "TECH-019",
@@ -237,7 +309,11 @@
           "pdf_pages": "27, 71–80"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-02",
+      "category": "Systèmes numériques, communications et IA",
+      "subcategory_id": "CAT-02-01",
+      "subcategory": "Communications et réseaux"
     },
     {
       "id": "TECH-020",
@@ -249,7 +325,11 @@
           "pdf_pages": "71–80, 123–133"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-02",
+      "category": "Systèmes numériques, communications et IA",
+      "subcategory_id": "CAT-02-01",
+      "subcategory": "Communications et réseaux"
     },
     {
       "id": "TECH-021",
@@ -261,7 +341,11 @@
           "pdf_pages": "71–80"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-02",
+      "category": "Systèmes numériques, communications et IA",
+      "subcategory_id": "CAT-02-02",
+      "subcategory": "Navigation, positionnement et temps"
     },
     {
       "id": "TECH-022",
@@ -273,7 +357,11 @@
           "pdf_pages": "81–88"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-06",
+      "category": "Robotique et automatisation industrielle",
+      "subcategory_id": "CAT-06-01",
+      "subcategory": "Robotique comme service et maintenance"
     },
     {
       "id": "TECH-023",
@@ -285,7 +373,11 @@
           "pdf_pages": "81–88"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-06",
+      "category": "Robotique et automatisation industrielle",
+      "subcategory_id": "CAT-06-01",
+      "subcategory": "Robotique comme service et maintenance"
     },
     {
       "id": "TECH-024",
@@ -297,7 +389,11 @@
           "pdf_pages": "81–88"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-06",
+      "category": "Robotique et automatisation industrielle",
+      "subcategory_id": "CAT-06-02",
+      "subcategory": "Déploiement et assemblage robotisés"
     },
     {
       "id": "TECH-025",
@@ -309,7 +405,11 @@
           "pdf_pages": "81–88"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-06",
+      "category": "Robotique et automatisation industrielle",
+      "subcategory_id": "CAT-06-02",
+      "subcategory": "Déploiement et assemblage robotisés"
     },
     {
       "id": "TECH-026",
@@ -321,7 +421,11 @@
           "pdf_pages": "89–96"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-07",
+      "category": "Infrastructures et habitat",
+      "subcategory_id": "CAT-07-01",
+      "subcategory": "Infrastructures de surface et services"
     },
     {
       "id": "TECH-027",
@@ -333,7 +437,11 @@
           "pdf_pages": "89–96, 111–122"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-05",
+      "category": "Extraction, ISRU et matériaux",
+      "subcategory_id": "CAT-05-06",
+      "subcategory": "Matériaux et fabrication à partir du régolithe"
     },
     {
       "id": "TECH-028",
@@ -345,7 +453,11 @@
           "pdf_pages": "89–96"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-07",
+      "category": "Infrastructures et habitat",
+      "subcategory_id": "CAT-07-01",
+      "subcategory": "Infrastructures de surface et services"
     },
     {
       "id": "TECH-029",
@@ -357,7 +469,11 @@
           "pdf_pages": "97–102"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-07",
+      "category": "Infrastructures et habitat",
+      "subcategory_id": "CAT-07-01",
+      "subcategory": "Infrastructures de surface et services"
     },
     {
       "id": "TECH-030",
@@ -369,7 +485,11 @@
           "pdf_pages": "97–102"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-07",
+      "category": "Infrastructures et habitat",
+      "subcategory_id": "CAT-07-01",
+      "subcategory": "Infrastructures de surface et services"
     },
     {
       "id": "TECH-031",
@@ -381,7 +501,11 @@
           "pdf_pages": "103–114"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-03",
+      "category": "Énergie et gestion thermique",
+      "subcategory_id": "CAT-03-04",
+      "subcategory": "Gestion thermique et radiative"
     },
     {
       "id": "TECH-032",
@@ -393,7 +517,11 @@
           "pdf_pages": "108–122"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-03",
+      "category": "Énergie et gestion thermique",
+      "subcategory_id": "CAT-03-04",
+      "subcategory": "Gestion thermique et radiative"
     },
     {
       "id": "TECH-033",
@@ -405,7 +533,11 @@
           "pdf_pages": "111–122"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-03",
+      "category": "Énergie et gestion thermique",
+      "subcategory_id": "CAT-03-04",
+      "subcategory": "Gestion thermique et radiative"
     },
     {
       "id": "TECH-034",
@@ -417,7 +549,11 @@
           "pdf_pages": "115–136"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-04",
+      "category": "Propulsion, mobilité et logistique",
+      "subcategory_id": "CAT-04-06",
+      "subcategory": "Fret et transport ferroviaire"
     },
     {
       "id": "TECH-035",
@@ -429,7 +565,11 @@
           "pdf_pages": "127–128"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-07",
+      "category": "Infrastructures et habitat",
+      "subcategory_id": "CAT-07-01",
+      "subcategory": "Infrastructures de surface et services"
     },
     {
       "id": "TECH-036",
@@ -441,7 +581,11 @@
           "pdf_pages": "128–130"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-07",
+      "category": "Infrastructures et habitat",
+      "subcategory_id": "CAT-07-01",
+      "subcategory": "Infrastructures de surface et services"
     },
     {
       "id": "TECH-037",
@@ -453,7 +597,11 @@
           "pdf_pages": "131"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-04",
+      "category": "Propulsion, mobilité et logistique",
+      "subcategory_id": "CAT-04-06",
+      "subcategory": "Fret et transport ferroviaire"
     },
     {
       "id": "TECH-038",
@@ -465,7 +613,11 @@
           "pdf_pages": "131–132"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-04",
+      "category": "Propulsion, mobilité et logistique",
+      "subcategory_id": "CAT-04-06",
+      "subcategory": "Fret et transport ferroviaire"
     },
     {
       "id": "TECH-039",
@@ -477,7 +629,11 @@
           "pdf_pages": "131–132"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-04",
+      "category": "Propulsion, mobilité et logistique",
+      "subcategory_id": "CAT-04-06",
+      "subcategory": "Fret et transport ferroviaire"
     },
     {
       "id": "TECH-040",
@@ -489,7 +645,11 @@
           "pdf_pages": "132"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-04",
+      "category": "Propulsion, mobilité et logistique",
+      "subcategory_id": "CAT-04-06",
+      "subcategory": "Fret et transport ferroviaire"
     },
     {
       "id": "TECH-041",
@@ -501,7 +661,11 @@
           "pdf_pages": "132"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-04",
+      "category": "Propulsion, mobilité et logistique",
+      "subcategory_id": "CAT-04-06",
+      "subcategory": "Fret et transport ferroviaire"
     },
     {
       "id": "TECH-042",
@@ -513,7 +677,11 @@
           "pdf_pages": "132"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-04",
+      "category": "Propulsion, mobilité et logistique",
+      "subcategory_id": "CAT-04-06",
+      "subcategory": "Fret et transport ferroviaire"
     },
     {
       "id": "TECH-043",
@@ -525,7 +693,11 @@
           "pdf_pages": "132"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-04",
+      "category": "Propulsion, mobilité et logistique",
+      "subcategory_id": "CAT-04-06",
+      "subcategory": "Fret et transport ferroviaire"
     },
     {
       "id": "TECH-044",
@@ -537,7 +709,11 @@
           "pdf_pages": "132"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-04",
+      "category": "Propulsion, mobilité et logistique",
+      "subcategory_id": "CAT-04-06",
+      "subcategory": "Fret et transport ferroviaire"
     },
     {
       "id": "TECH-045",
@@ -549,7 +725,11 @@
           "pdf_pages": "132"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-04",
+      "category": "Propulsion, mobilité et logistique",
+      "subcategory_id": "CAT-04-06",
+      "subcategory": "Fret et transport ferroviaire"
     },
     {
       "id": "TECH-046",
@@ -561,7 +741,11 @@
           "pdf_pages": "132–133"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-07",
+      "category": "Infrastructures et habitat",
+      "subcategory_id": "CAT-07-01",
+      "subcategory": "Infrastructures de surface et services"
     },
     {
       "id": "TECH-047",
@@ -573,7 +757,11 @@
           "pdf_pages": "132–133"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-06",
+      "category": "Robotique et automatisation industrielle",
+      "subcategory_id": "CAT-06-03",
+      "subcategory": "Automatisation et inspection robotisée"
     },
     {
       "id": "TECH-048",
@@ -585,7 +773,11 @@
           "pdf_pages": "133"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-07",
+      "category": "Infrastructures et habitat",
+      "subcategory_id": "CAT-07-01",
+      "subcategory": "Infrastructures de surface et services"
     },
     {
       "id": "TECH-049",
@@ -597,7 +789,11 @@
           "pdf_pages": "124–130"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-07",
+      "category": "Infrastructures et habitat",
+      "subcategory_id": "CAT-07-01",
+      "subcategory": "Infrastructures de surface et services"
     },
     {
       "id": "TECH-050",
@@ -609,7 +805,11 @@
           "pdf_pages": "124–130"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-03",
+      "category": "Énergie et gestion thermique",
+      "subcategory_id": "CAT-03-03",
+      "subcategory": "Transmission et distribution de puissance"
     },
     {
       "id": "TECH-051",
@@ -621,7 +821,11 @@
           "pdf_pages": "124–130"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-02",
+      "category": "Systèmes numériques, communications et IA",
+      "subcategory_id": "CAT-02-01",
+      "subcategory": "Communications et réseaux"
     },
     {
       "id": "TECH-052",
@@ -633,7 +837,11 @@
           "pdf_pages": "124–130"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-03",
+      "category": "Énergie et gestion thermique",
+      "subcategory_id": "CAT-03-04",
+      "subcategory": "Gestion thermique et radiative"
     },
     {
       "id": "TECH-053",
@@ -645,7 +853,11 @@
           "pdf_pages": "131–140"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-07",
+      "category": "Infrastructures et habitat",
+      "subcategory_id": "CAT-07-02",
+      "subcategory": "Infrastructures orbitales et assemblage modulaire"
     },
     {
       "id": "TECH-054",
@@ -657,7 +869,11 @@
           "pdf_pages": "131–140"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-05",
+      "category": "Extraction, ISRU et matériaux",
+      "subcategory_id": "CAT-05-05",
+      "subcategory": "Recyclage et valorisation de coproduits"
     },
     {
       "id": "TECH-055",
@@ -669,7 +885,11 @@
           "pdf_pages": "191–196"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-07",
+      "category": "Infrastructures et habitat",
+      "subcategory_id": "CAT-07-03",
+      "subcategory": "Habitat, support-vie et bioproduction"
     },
     {
       "id": "TECH-056",
@@ -681,7 +901,11 @@
           "pdf_pages": "201–202"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-05",
+      "category": "Extraction, ISRU et matériaux",
+      "subcategory_id": "CAT-05-07",
+      "subcategory": "Extraction biologique et biomining"
     },
     {
       "id": "TECH-057",
@@ -693,7 +917,11 @@
           "pdf_pages": "4–5"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-05",
+      "category": "Extraction, ISRU et matériaux",
+      "subcategory_id": "CAT-05-02",
+      "subcategory": "Eau et volatils"
     },
     {
       "id": "TECH-058",
@@ -705,7 +933,11 @@
           "pdf_pages": "4–5"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-05",
+      "category": "Extraction, ISRU et matériaux",
+      "subcategory_id": "CAT-05-02",
+      "subcategory": "Eau et volatils"
     },
     {
       "id": "TECH-059",
@@ -717,7 +949,11 @@
           "pdf_pages": "4–5"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-05",
+      "category": "Extraction, ISRU et matériaux",
+      "subcategory_id": "CAT-05-02",
+      "subcategory": "Eau et volatils"
     },
     {
       "id": "TECH-060",
@@ -729,7 +965,11 @@
           "pdf_pages": "4–5"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-05",
+      "category": "Extraction, ISRU et matériaux",
+      "subcategory_id": "CAT-05-03",
+      "subcategory": "Extraction d’oxygène et procédés chimiques"
     },
     {
       "id": "TECH-061",
@@ -741,7 +981,11 @@
           "pdf_pages": "4–7"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-05",
+      "category": "Extraction, ISRU et matériaux",
+      "subcategory_id": "CAT-05-03",
+      "subcategory": "Extraction d’oxygène et procédés chimiques"
     },
     {
       "id": "TECH-062",
@@ -753,7 +997,11 @@
           "pdf_pages": "4"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-05",
+      "category": "Extraction, ISRU et matériaux",
+      "subcategory_id": "CAT-05-03",
+      "subcategory": "Extraction d’oxygène et procédés chimiques"
     },
     {
       "id": "TECH-063",
@@ -765,7 +1013,11 @@
           "pdf_pages": "6–7"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-05",
+      "category": "Extraction, ISRU et matériaux",
+      "subcategory_id": "CAT-05-03",
+      "subcategory": "Extraction d’oxygène et procédés chimiques"
     },
     {
       "id": "TECH-064",
@@ -777,7 +1029,11 @@
           "pdf_pages": "6–7"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-05",
+      "category": "Extraction, ISRU et matériaux",
+      "subcategory_id": "CAT-05-03",
+      "subcategory": "Extraction d’oxygène et procédés chimiques"
     },
     {
       "id": "TECH-065",
@@ -789,7 +1045,11 @@
           "pdf_pages": "6–7"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-05",
+      "category": "Extraction, ISRU et matériaux",
+      "subcategory_id": "CAT-05-03",
+      "subcategory": "Extraction d’oxygène et procédés chimiques"
     },
     {
       "id": "TECH-066",
@@ -801,7 +1061,11 @@
           "pdf_pages": "7"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-05",
+      "category": "Extraction, ISRU et matériaux",
+      "subcategory_id": "CAT-05-03",
+      "subcategory": "Extraction d’oxygène et procédés chimiques"
     },
     {
       "id": "TECH-067",
@@ -813,7 +1077,11 @@
           "pdf_pages": "8–10"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-05",
+      "category": "Extraction, ISRU et matériaux",
+      "subcategory_id": "CAT-05-06",
+      "subcategory": "Matériaux et fabrication à partir du régolithe"
     },
     {
       "id": "TECH-068",
@@ -825,7 +1093,11 @@
           "pdf_pages": "8–10"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-05",
+      "category": "Extraction, ISRU et matériaux",
+      "subcategory_id": "CAT-05-06",
+      "subcategory": "Matériaux et fabrication à partir du régolithe"
     },
     {
       "id": "TECH-069",
@@ -837,7 +1109,11 @@
           "pdf_pages": "8–10"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-05",
+      "category": "Extraction, ISRU et matériaux",
+      "subcategory_id": "CAT-05-06",
+      "subcategory": "Matériaux et fabrication à partir du régolithe"
     },
     {
       "id": "TECH-070",
@@ -849,7 +1125,11 @@
           "pdf_pages": "8–10"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-05",
+      "category": "Extraction, ISRU et matériaux",
+      "subcategory_id": "CAT-05-06",
+      "subcategory": "Matériaux et fabrication à partir du régolithe"
     },
     {
       "id": "TECH-071",
@@ -861,7 +1141,11 @@
           "pdf_pages": "8–10"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-05",
+      "category": "Extraction, ISRU et matériaux",
+      "subcategory_id": "CAT-05-06",
+      "subcategory": "Matériaux et fabrication à partir du régolithe"
     },
     {
       "id": "TECH-072",
@@ -873,7 +1157,11 @@
           "pdf_pages": "8–10"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-05",
+      "category": "Extraction, ISRU et matériaux",
+      "subcategory_id": "CAT-05-06",
+      "subcategory": "Matériaux et fabrication à partir du régolithe"
     },
     {
       "id": "TECH-073",
@@ -885,7 +1173,11 @@
           "pdf_pages": "10–12"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-07",
+      "category": "Infrastructures et habitat",
+      "subcategory_id": "CAT-07-03",
+      "subcategory": "Habitat, support-vie et bioproduction"
     },
     {
       "id": "TECH-074",
@@ -897,7 +1189,11 @@
           "pdf_pages": "3, 10–12"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-03",
+      "category": "Énergie et gestion thermique",
+      "subcategory_id": "CAT-03-01",
+      "subcategory": "Production et conversion énergétique"
     },
     {
       "id": "TECH-075",
@@ -909,7 +1205,11 @@
           "pdf_pages": "1–3"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-04",
+      "category": "Propulsion, mobilité et logistique",
+      "subcategory_id": "CAT-04-02",
+      "subcategory": "Propulsion chimique et autophage"
     },
     {
       "id": "TECH-076",
@@ -921,7 +1221,11 @@
           "pdf_pages": "1–3, 10–16"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-04",
+      "category": "Propulsion, mobilité et logistique",
+      "subcategory_id": "CAT-04-03",
+      "subcategory": "Propulsion électrique, nucléaire et avancée"
     },
     {
       "id": "TECH-077",
@@ -933,7 +1237,11 @@
           "pdf_pages": "1–3, 16–22"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-04",
+      "category": "Propulsion, mobilité et logistique",
+      "subcategory_id": "CAT-04-03",
+      "subcategory": "Propulsion électrique, nucléaire et avancée"
     },
     {
       "id": "TECH-078",
@@ -945,7 +1253,11 @@
           "pdf_pages": "12–18"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-04",
+      "category": "Propulsion, mobilité et logistique",
+      "subcategory_id": "CAT-04-03",
+      "subcategory": "Propulsion électrique, nucléaire et avancée"
     },
     {
       "id": "TECH-079",
@@ -957,7 +1269,11 @@
           "pdf_pages": "1–3, 6–10"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-03",
+      "category": "Énergie et gestion thermique",
+      "subcategory_id": "CAT-03-01",
+      "subcategory": "Production et conversion énergétique"
     },
     {
       "id": "TECH-080",
@@ -969,7 +1285,11 @@
           "pdf_pages": "1–3, 22–26"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-04",
+      "category": "Propulsion, mobilité et logistique",
+      "subcategory_id": "CAT-04-03",
+      "subcategory": "Propulsion électrique, nucléaire et avancée"
     },
     {
       "id": "TECH-081",
@@ -981,7 +1301,11 @@
           "pdf_pages": "1–3, 22–26"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-04",
+      "category": "Propulsion, mobilité et logistique",
+      "subcategory_id": "CAT-04-03",
+      "subcategory": "Propulsion électrique, nucléaire et avancée"
     },
     {
       "id": "TECH-082",
@@ -993,7 +1317,11 @@
           "pdf_pages": "1–3, 22–26"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-04",
+      "category": "Propulsion, mobilité et logistique",
+      "subcategory_id": "CAT-04-03",
+      "subcategory": "Propulsion électrique, nucléaire et avancée"
     },
     {
       "id": "TECH-083",
@@ -1005,7 +1333,11 @@
           "pdf_pages": "1–3, 10–14"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-04",
+      "category": "Propulsion, mobilité et logistique",
+      "subcategory_id": "CAT-04-04",
+      "subcategory": "Transfert orbital et gestion des ergols"
     },
     {
       "id": "TECH-084",
@@ -1017,7 +1349,11 @@
           "pdf_pages": "1–3, 16–22"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-03",
+      "category": "Énergie et gestion thermique",
+      "subcategory_id": "CAT-03-04",
+      "subcategory": "Gestion thermique et radiative"
     },
     {
       "id": "TECH-085",
@@ -1029,7 +1365,11 @@
           "pdf_pages": "1–3, 10–22"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-03",
+      "category": "Énergie et gestion thermique",
+      "subcategory_id": "CAT-03-04",
+      "subcategory": "Gestion thermique et radiative"
     },
     {
       "id": "TECH-086",
@@ -1041,7 +1381,11 @@
           "pdf_pages": "1–3, 16–22"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-03",
+      "category": "Énergie et gestion thermique",
+      "subcategory_id": "CAT-03-01",
+      "subcategory": "Production et conversion énergétique"
     },
     {
       "id": "TECH-087",
@@ -1053,7 +1397,11 @@
           "pdf_pages": "références p. 3; corps à confirmer"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-04",
+      "category": "Propulsion, mobilité et logistique",
+      "subcategory_id": "CAT-04-03",
+      "subcategory": "Propulsion électrique, nucléaire et avancée"
     },
     {
       "id": "TECH-088",
@@ -1065,7 +1413,11 @@
           "pdf_pages": "références p. 4"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-04",
+      "category": "Propulsion, mobilité et logistique",
+      "subcategory_id": "CAT-04-03",
+      "subcategory": "Propulsion électrique, nucléaire et avancée"
     },
     {
       "id": "TECH-089",
@@ -1077,7 +1429,11 @@
           "pdf_pages": "2–7"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-02",
+      "category": "Systèmes numériques, communications et IA",
+      "subcategory_id": "CAT-02-03",
+      "subcategory": "Avionique et calcul spatial"
     },
     {
       "id": "TECH-090",
@@ -1089,7 +1445,11 @@
           "pdf_pages": "3–6"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-02",
+      "category": "Systèmes numériques, communications et IA",
+      "subcategory_id": "CAT-02-03",
+      "subcategory": "Avionique et calcul spatial"
     },
     {
       "id": "TECH-091",
@@ -1101,7 +1461,11 @@
           "pdf_pages": "3–6"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-02",
+      "category": "Systèmes numériques, communications et IA",
+      "subcategory_id": "CAT-02-03",
+      "subcategory": "Avionique et calcul spatial"
     },
     {
       "id": "TECH-092",
@@ -1113,7 +1477,11 @@
           "pdf_pages": "4–7"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-02",
+      "category": "Systèmes numériques, communications et IA",
+      "subcategory_id": "CAT-02-03",
+      "subcategory": "Avionique et calcul spatial"
     },
     {
       "id": "TECH-093",
@@ -1125,7 +1493,11 @@
           "pdf_pages": "4–8"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-02",
+      "category": "Systèmes numériques, communications et IA",
+      "subcategory_id": "CAT-02-03",
+      "subcategory": "Avionique et calcul spatial"
     },
     {
       "id": "TECH-094",
@@ -1137,7 +1509,11 @@
           "pdf_pages": "5–10"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-02",
+      "category": "Systèmes numériques, communications et IA",
+      "subcategory_id": "CAT-02-03",
+      "subcategory": "Avionique et calcul spatial"
     },
     {
       "id": "TECH-095",
@@ -1149,7 +1525,11 @@
           "pdf_pages": "6–12"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-02",
+      "category": "Systèmes numériques, communications et IA",
+      "subcategory_id": "CAT-02-01",
+      "subcategory": "Communications et réseaux"
     },
     {
       "id": "TECH-096",
@@ -1161,7 +1541,11 @@
           "pdf_pages": "11–16"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-02",
+      "category": "Systèmes numériques, communications et IA",
+      "subcategory_id": "CAT-02-01",
+      "subcategory": "Communications et réseaux"
     },
     {
       "id": "TECH-097",
@@ -1173,7 +1557,11 @@
           "pdf_pages": "12–17"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-02",
+      "category": "Systèmes numériques, communications et IA",
+      "subcategory_id": "CAT-02-04",
+      "subcategory": "Autonomie et fiabilité"
     },
     {
       "id": "TECH-098",
@@ -1185,7 +1573,11 @@
           "pdf_pages": "13–18"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-02",
+      "category": "Systèmes numériques, communications et IA",
+      "subcategory_id": "CAT-02-04",
+      "subcategory": "Autonomie et fiabilité"
     },
     {
       "id": "TECH-099",
@@ -1197,7 +1589,11 @@
           "pdf_pages": "14–19"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-02",
+      "category": "Systèmes numériques, communications et IA",
+      "subcategory_id": "CAT-02-05",
+      "subcategory": "IA embarquée et calcul distribué"
     },
     {
       "id": "TECH-100",
@@ -1209,7 +1605,11 @@
           "pdf_pages": "4–7"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-07",
+      "category": "Infrastructures et habitat",
+      "subcategory_id": "CAT-07-02",
+      "subcategory": "Infrastructures orbitales et assemblage modulaire"
     },
     {
       "id": "TECH-101",
@@ -1221,7 +1621,11 @@
           "pdf_pages": "6–10"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-07",
+      "category": "Infrastructures et habitat",
+      "subcategory_id": "CAT-07-02",
+      "subcategory": "Infrastructures orbitales et assemblage modulaire"
     },
     {
       "id": "TECH-102",
@@ -1233,7 +1637,11 @@
           "pdf_pages": "8–13"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-07",
+      "category": "Infrastructures et habitat",
+      "subcategory_id": "CAT-07-02",
+      "subcategory": "Infrastructures orbitales et assemblage modulaire"
     },
     {
       "id": "TECH-103",
@@ -1245,7 +1653,11 @@
           "pdf_pages": "10–16"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-07",
+      "category": "Infrastructures et habitat",
+      "subcategory_id": "CAT-07-02",
+      "subcategory": "Infrastructures orbitales et assemblage modulaire"
     },
     {
       "id": "TECH-104",
@@ -1257,7 +1669,11 @@
           "pdf_pages": "4–9"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-07",
+      "category": "Infrastructures et habitat",
+      "subcategory_id": "CAT-07-02",
+      "subcategory": "Infrastructures orbitales et assemblage modulaire"
     },
     {
       "id": "TECH-105",
@@ -1269,7 +1685,11 @@
           "pdf_pages": "6–12"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-07",
+      "category": "Infrastructures et habitat",
+      "subcategory_id": "CAT-07-02",
+      "subcategory": "Infrastructures orbitales et assemblage modulaire"
     },
     {
       "id": "TECH-106",
@@ -1281,7 +1701,11 @@
           "pdf_pages": "2–5, 14–20"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-06",
+      "category": "Robotique et automatisation industrielle",
+      "subcategory_id": "CAT-06-02",
+      "subcategory": "Déploiement et assemblage robotisés"
     },
     {
       "id": "TECH-107",
@@ -1293,7 +1717,11 @@
           "pdf_pages": "2–5, 16–21"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-07",
+      "category": "Infrastructures et habitat",
+      "subcategory_id": "CAT-07-02",
+      "subcategory": "Infrastructures orbitales et assemblage modulaire"
     },
     {
       "id": "TECH-108",
@@ -1305,7 +1733,11 @@
           "pdf_pages": "1, 4–8"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-04",
+      "category": "Propulsion, mobilité et logistique",
+      "subcategory_id": "CAT-04-01",
+      "subcategory": "Lanceurs et transport atmosphérique"
     },
     {
       "id": "TECH-109",
@@ -1317,7 +1749,11 @@
           "pdf_pages": "1, 7–10"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-04",
+      "category": "Propulsion, mobilité et logistique",
+      "subcategory_id": "CAT-04-01",
+      "subcategory": "Lanceurs et transport atmosphérique"
     },
     {
       "id": "TECH-110",
@@ -1329,7 +1765,11 @@
           "pdf_pages": "1, 8–12"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-04",
+      "category": "Propulsion, mobilité et logistique",
+      "subcategory_id": "CAT-04-04",
+      "subcategory": "Transfert orbital et gestion des ergols"
     },
     {
       "id": "TECH-111",
@@ -1341,7 +1781,11 @@
           "pdf_pages": "8–12"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-04",
+      "category": "Propulsion, mobilité et logistique",
+      "subcategory_id": "CAT-04-04",
+      "subcategory": "Transfert orbital et gestion des ergols"
     },
     {
       "id": "TECH-112",
@@ -1353,7 +1797,11 @@
           "pdf_pages": "8–12"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-04",
+      "category": "Propulsion, mobilité et logistique",
+      "subcategory_id": "CAT-04-04",
+      "subcategory": "Transfert orbital et gestion des ergols"
     },
     {
       "id": "TECH-113",
@@ -1365,7 +1813,11 @@
           "pdf_pages": "1, 9–12"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-04",
+      "category": "Propulsion, mobilité et logistique",
+      "subcategory_id": "CAT-04-04",
+      "subcategory": "Transfert orbital et gestion des ergols"
     },
     {
       "id": "TECH-114",
@@ -1377,7 +1829,11 @@
           "pdf_pages": "1, 9–12"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-04",
+      "category": "Propulsion, mobilité et logistique",
+      "subcategory_id": "CAT-04-04",
+      "subcategory": "Transfert orbital et gestion des ergols"
     },
     {
       "id": "TECH-115",
@@ -1389,7 +1845,11 @@
           "pdf_pages": "1, 12–15"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-03",
+      "category": "Énergie et gestion thermique",
+      "subcategory_id": "CAT-03-04",
+      "subcategory": "Gestion thermique et radiative"
     },
     {
       "id": "TECH-116",
@@ -1401,7 +1861,11 @@
           "pdf_pages": "1, 12–15"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-04",
+      "category": "Propulsion, mobilité et logistique",
+      "subcategory_id": "CAT-04-05",
+      "subcategory": "Atterrissage et mobilité de surface"
     },
     {
       "id": "TECH-117",
@@ -1413,7 +1877,11 @@
           "pdf_pages": "10–14"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-04",
+      "category": "Propulsion, mobilité et logistique",
+      "subcategory_id": "CAT-04-01",
+      "subcategory": "Lanceurs et transport atmosphérique"
     },
     {
       "id": "TECH-118",
@@ -1425,7 +1893,11 @@
           "pdf_pages": "1–4, 8–14"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-02",
+      "category": "Systèmes numériques, communications et IA",
+      "subcategory_id": "CAT-02-05",
+      "subcategory": "IA embarquée et calcul distribué"
     },
     {
       "id": "TECH-119",
@@ -1437,7 +1909,11 @@
           "pdf_pages": "1, 10–18"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-02",
+      "category": "Systèmes numériques, communications et IA",
+      "subcategory_id": "CAT-02-05",
+      "subcategory": "IA embarquée et calcul distribué"
     },
     {
       "id": "TECH-120",
@@ -1449,7 +1925,11 @@
           "pdf_pages": "1, 10–18"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-02",
+      "category": "Systèmes numériques, communications et IA",
+      "subcategory_id": "CAT-02-05",
+      "subcategory": "IA embarquée et calcul distribué"
     },
     {
       "id": "TECH-121",
@@ -1461,7 +1941,11 @@
           "pdf_pages": "1, 15–22"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-02",
+      "category": "Systèmes numériques, communications et IA",
+      "subcategory_id": "CAT-02-05",
+      "subcategory": "IA embarquée et calcul distribué"
     },
     {
       "id": "TECH-122",
@@ -1473,7 +1957,11 @@
           "pdf_pages": "1, 15–22"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-02",
+      "category": "Systèmes numériques, communications et IA",
+      "subcategory_id": "CAT-02-05",
+      "subcategory": "IA embarquée et calcul distribué"
     },
     {
       "id": "TECH-123",
@@ -1485,7 +1973,11 @@
           "pdf_pages": "1, 22–29"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-02",
+      "category": "Systèmes numériques, communications et IA",
+      "subcategory_id": "CAT-02-02",
+      "subcategory": "Navigation, positionnement et temps"
     },
     {
       "id": "TECH-124",
@@ -1497,7 +1989,11 @@
           "pdf_pages": "1, 22–29"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-02",
+      "category": "Systèmes numériques, communications et IA",
+      "subcategory_id": "CAT-02-05",
+      "subcategory": "IA embarquée et calcul distribué"
     },
     {
       "id": "TECH-125",
@@ -1509,7 +2005,11 @@
           "pdf_pages": "1, 27–32"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-02",
+      "category": "Systèmes numériques, communications et IA",
+      "subcategory_id": "CAT-02-04",
+      "subcategory": "Autonomie et fiabilité"
     },
     {
       "id": "TECH-126",
@@ -1521,7 +2021,11 @@
           "pdf_pages": "1–4"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-02",
+      "category": "Systèmes numériques, communications et IA",
+      "subcategory_id": "CAT-02-05",
+      "subcategory": "IA embarquée et calcul distribué"
     },
     {
       "id": "TECH-127",
@@ -1533,7 +2037,11 @@
           "pdf_pages": "1–5"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-02",
+      "category": "Systèmes numériques, communications et IA",
+      "subcategory_id": "CAT-02-05",
+      "subcategory": "IA embarquée et calcul distribué"
     },
     {
       "id": "TECH-128",
@@ -1545,7 +2053,11 @@
           "pdf_pages": "6–7"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-04",
+      "category": "Propulsion, mobilité et logistique",
+      "subcategory_id": "CAT-04-03",
+      "subcategory": "Propulsion électrique, nucléaire et avancée"
     },
     {
       "id": "TECH-129",
@@ -1557,7 +2069,11 @@
           "pdf_pages": "6–7"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-04",
+      "category": "Propulsion, mobilité et logistique",
+      "subcategory_id": "CAT-04-03",
+      "subcategory": "Propulsion électrique, nucléaire et avancée"
     },
     {
       "id": "TECH-130",
@@ -1569,7 +2085,11 @@
           "pdf_pages": "7–8"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-04",
+      "category": "Propulsion, mobilité et logistique",
+      "subcategory_id": "CAT-04-03",
+      "subcategory": "Propulsion électrique, nucléaire et avancée"
     },
     {
       "id": "TECH-131",
@@ -1581,7 +2101,11 @@
           "pdf_pages": "7–8"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-04",
+      "category": "Propulsion, mobilité et logistique",
+      "subcategory_id": "CAT-04-03",
+      "subcategory": "Propulsion électrique, nucléaire et avancée"
     },
     {
       "id": "TECH-132",
@@ -1593,7 +2117,11 @@
           "pdf_pages": "8–10"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-06",
+      "category": "Robotique et automatisation industrielle",
+      "subcategory_id": "CAT-06-03",
+      "subcategory": "Automatisation et inspection robotisée"
     },
     {
       "id": "TECH-133",
@@ -1605,7 +2133,11 @@
           "pdf_pages": "5–7"
         }
       ],
-      "documentary_status": "Technologie ou système explicitement présenté"
+      "documentary_status": "Technologie ou système explicitement présenté",
+      "category_id": "CAT-01",
+      "category": "Exploration et prospection",
+      "subcategory_id": "CAT-01-01",
+      "subcategory": "Observation et télédétection"
     },
     {
       "id": "TECH-134",
@@ -1617,7 +2149,11 @@
           "pdf_pages": "glossaire PDF 310; voir sections mobilité"
         }
       ],
-      "documentary_status": "Architecture, capacité ou technologie de programme — statut à préciser"
+      "documentary_status": "Architecture, capacité ou technologie de programme — statut à préciser",
+      "category_id": "CAT-04",
+      "category": "Propulsion, mobilité et logistique",
+      "subcategory_id": "CAT-04-05",
+      "subcategory": "Atterrissage et mobilité de surface"
     },
     {
       "id": "TECH-135",
@@ -1629,7 +2165,11 @@
           "pdf_pages": "glossaire PDF 310; sections mobilité"
         }
       ],
-      "documentary_status": "Architecture, capacité ou technologie de programme — statut à préciser"
+      "documentary_status": "Architecture, capacité ou technologie de programme — statut à préciser",
+      "category_id": "CAT-04",
+      "category": "Propulsion, mobilité et logistique",
+      "subcategory_id": "CAT-04-05",
+      "subcategory": "Atterrissage et mobilité de surface"
     },
     {
       "id": "TECH-136",
@@ -1641,7 +2181,11 @@
           "pdf_pages": "architecture, sections transport et glossaire"
         }
       ],
-      "documentary_status": "Architecture, capacité ou technologie de programme — statut à préciser"
+      "documentary_status": "Architecture, capacité ou technologie de programme — statut à préciser",
+      "category_id": "CAT-04",
+      "category": "Propulsion, mobilité et logistique",
+      "subcategory_id": "CAT-04-05",
+      "subcategory": "Atterrissage et mobilité de surface"
     },
     {
       "id": "TECH-137",
@@ -1653,7 +2197,11 @@
           "pdf_pages": "glossaire PDF 310"
         }
       ],
-      "documentary_status": "Architecture, capacité ou technologie de programme — statut à préciser"
+      "documentary_status": "Architecture, capacité ou technologie de programme — statut à préciser",
+      "category_id": "CAT-04",
+      "category": "Propulsion, mobilité et logistique",
+      "subcategory_id": "CAT-04-04",
+      "subcategory": "Transfert orbital et gestion des ergols"
     },
     {
       "id": "TECH-138",
@@ -1665,7 +2213,11 @@
           "pdf_pages": "glossaire et gaps propulsion PDF 310"
         }
       ],
-      "documentary_status": "Architecture, capacité ou technologie de programme — statut à préciser"
+      "documentary_status": "Architecture, capacité ou technologie de programme — statut à préciser",
+      "category_id": "CAT-04",
+      "category": "Propulsion, mobilité et logistique",
+      "subcategory_id": "CAT-04-03",
+      "subcategory": "Propulsion électrique, nucléaire et avancée"
     },
     {
       "id": "TECH-139",
@@ -1677,7 +2229,11 @@
           "pdf_pages": "glossaire et gaps propulsion PDF 310"
         }
       ],
-      "documentary_status": "Architecture, capacité ou technologie de programme — statut à préciser"
+      "documentary_status": "Architecture, capacité ou technologie de programme — statut à préciser",
+      "category_id": "CAT-04",
+      "category": "Propulsion, mobilité et logistique",
+      "subcategory_id": "CAT-04-03",
+      "subcategory": "Propulsion électrique, nucléaire et avancée"
     },
     {
       "id": "TECH-140",
@@ -1689,7 +2245,11 @@
           "pdf_pages": "glossaire et gaps propulsion PDF 310"
         }
       ],
-      "documentary_status": "Architecture, capacité ou technologie de programme — statut à préciser"
+      "documentary_status": "Architecture, capacité ou technologie de programme — statut à préciser",
+      "category_id": "CAT-04",
+      "category": "Propulsion, mobilité et logistique",
+      "subcategory_id": "CAT-04-03",
+      "subcategory": "Propulsion électrique, nucléaire et avancée"
     },
     {
       "id": "TECH-141",
@@ -1701,7 +2261,11 @@
           "pdf_pages": "glossaire PDF 310"
         }
       ],
-      "documentary_status": "Architecture, capacité ou technologie de programme — statut à préciser"
+      "documentary_status": "Architecture, capacité ou technologie de programme — statut à préciser",
+      "category_id": "CAT-04",
+      "category": "Propulsion, mobilité et logistique",
+      "subcategory_id": "CAT-04-04",
+      "subcategory": "Transfert orbital et gestion des ergols"
     },
     {
       "id": "TECH-142",
@@ -1713,7 +2277,11 @@
           "pdf_pages": "architecture, sections habitat/transport"
         }
       ],
-      "documentary_status": "Architecture, capacité ou technologie de programme — statut à préciser"
+      "documentary_status": "Architecture, capacité ou technologie de programme — statut à préciser",
+      "category_id": "CAT-07",
+      "category": "Infrastructures et habitat",
+      "subcategory_id": "CAT-07-03",
+      "subcategory": "Habitat, support-vie et bioproduction"
     },
     {
       "id": "TECH-143",
@@ -1725,42 +2293,271 @@
           "pdf_pages": "sections atterrissage et gaps, pages PDF à vérifier"
         }
       ],
-      "documentary_status": "Architecture, capacité ou technologie de programme — statut à préciser"
+      "documentary_status": "Architecture, capacité ou technologie de programme — statut à préciser",
+      "category_id": "CAT-04",
+      "category": "Propulsion, mobilité et logistique",
+      "subcategory_id": "CAT-04-05",
+      "subcategory": "Atterrissage et mobilité de surface"
     },
     {
       "id": "TECH-144",
       "name": "Propulsion hybride autophage",
       "description": "Propulsion chimique hybride où une partie de la structure combustible du véhicule est progressivement consommée comme carburant, réduisant la masse inerte et le besoin de réservoirs dédiés.",
-      "sources": [{"document": "IAC2025_OPAL_article_author_version.pdf", "pdf_pages": "4–5, 8"}],
-      "documentary_status": "Concept étudié et architecture en développement ; performances chiffrées issues d’un modèle de faisabilité"
+      "sources": [
+        {
+          "document": "IAC2025_OPAL_article_author_version.pdf",
+          "pdf_pages": "4–5, 8"
+        }
+      ],
+      "documentary_status": "Concept étudié et architecture en développement ; performances chiffrées issues d’un modèle de faisabilité",
+      "category_id": "CAT-04",
+      "category": "Propulsion, mobilité et logistique",
+      "subcategory_id": "CAT-04-02",
+      "subcategory": "Propulsion chimique et autophage"
     },
     {
       "id": "TECH-145",
       "name": "Fuselage polymère combustible servant de réservoir-propergol",
       "description": "Structure thermoplastique dont la paroi combustible est entraînée vers la chambre et brûlée avec l’oxydant ; elle assure aussi le stockage et la mise en pression mécanique du propergol dans l’architecture étudiée.",
-      "sources": [{"document": "IAC2025_OPAL_article_author_version.pdf", "pdf_pages": "4–7, 8"}],
-      "documentary_status": "Principe et matériaux étudiés ; contraintes de vide, dégazage, radiation, étanchéité et tenue mécanique encore à traiter"
+      "sources": [
+        {
+          "document": "IAC2025_OPAL_article_author_version.pdf",
+          "pdf_pages": "4–7, 8"
+        }
+      ],
+      "documentary_status": "Principe et matériaux étudiés ; contraintes de vide, dégazage, radiation, étanchéité et tenue mécanique encore à traiter",
+      "category_id": "CAT-04",
+      "category": "Propulsion, mobilité et logistique",
+      "subcategory_id": "CAT-04-02",
+      "subcategory": "Propulsion chimique et autophage"
     },
     {
       "id": "TECH-146",
       "name": "Système électromécanique d’insertion du propergol solide",
       "description": "Mécanisme motorisé qui avance la structure-propergol combustible dans l’ensemble de propulsion ; sa vitesse d’insertion règle le débit et influence la poussée, avec une demande électrique pendant les manœuvres.",
-      "sources": [{"document": "IAC2025_OPAL_article_author_version.pdf", "pdf_pages": "6–8"}],
-      "documentary_status": "Élément du modèle et de l’architecture OPAL ; consommation électrique et maîtrise fine de l’allumage citées comme contraintes"
+      "sources": [
+        {
+          "document": "IAC2025_OPAL_article_author_version.pdf",
+          "pdf_pages": "6–8"
+        }
+      ],
+      "documentary_status": "Élément du modèle et de l’architecture OPAL ; consommation électrique et maîtrise fine de l’allumage citées comme contraintes",
+      "category_id": "CAT-04",
+      "category": "Propulsion, mobilité et logistique",
+      "subcategory_id": "CAT-04-02",
+      "subcategory": "Propulsion chimique et autophage"
     },
     {
       "id": "TECH-147",
       "name": "OPAL, propulseur autophage hybride pour transferts orbitaux",
       "description": "Propulseur chimique autophage en développement, présenté pour des remorqueurs orbitaux et des transferts de petits satellites ; l’article étudie notamment une mission de transfert vers l’orbite lunaire basse.",
-      "sources": [{"document": "IAC2025_OPAL_article_author_version.pdf", "pdf_pages": "2–8"}],
-      "documentary_status": "Produit en développement ; résultats de performance rapportés dans l’article par comparaison modélisée, mission de démonstration future"
+      "sources": [
+        {
+          "document": "IAC2025_OPAL_article_author_version.pdf",
+          "pdf_pages": "2–8"
+        }
+      ],
+      "documentary_status": "Produit en développement ; résultats de performance rapportés dans l’article par comparaison modélisée, mission de démonstration future",
+      "category_id": "CAT-04",
+      "category": "Propulsion, mobilité et logistique",
+      "subcategory_id": "CAT-04-02",
+      "subcategory": "Propulsion chimique et autophage"
     },
     {
       "id": "TECH-148",
       "name": "Architecture en grappe de propulseurs autophages",
       "description": "Association de plusieurs unités autophages pour adapter la capacité de propulsion à différentes missions et faciliter l’intégration dans le volume disponible d’une coiffe.",
-      "sources": [{"document": "IAC2025_OPAL_article_author_version.pdf", "pdf_pages": "7–8"}],
-      "documentary_status": "Architecture évaluée dans des scénarios de mission ; bénéfices présentés par modélisation, compromis d’intégration à valider"
+      "sources": [
+        {
+          "document": "IAC2025_OPAL_article_author_version.pdf",
+          "pdf_pages": "7–8"
+        }
+      ],
+      "documentary_status": "Architecture évaluée dans des scénarios de mission ; bénéfices présentés par modélisation, compromis d’intégration à valider",
+      "category_id": "CAT-04",
+      "category": "Propulsion, mobilité et logistique",
+      "subcategory_id": "CAT-04-02",
+      "subcategory": "Propulsion chimique et autophage"
+    },
+    {
+      "id": "TECH-149",
+      "name": "Bio-lixiviation microbienne de matériau astéroïdal en microgravité",
+      "description": "Expérience BioAsteroid : cultures microbiennes utilisées pour lixivier des éléments d’un matériau météoritique L-chondrite à bord de l’ISS. Preuve de concept expérimentale ; rendement variable et aucune rentabilité industrielle démontrée.",
+      "sources": [
+        {
+          "document": "s41526-026-00567-3.pdf",
+          "pdf_pages": "4–9"
+        }
+      ],
+      "documentary_status": "Démonstration expérimentale en microgravité (preuve de concept ; pas une capacité commerciale)",
+      "category_id": "CAT-05",
+      "category": "Extraction, ISRU et matériaux",
+      "subcategory_id": "CAT-05-07",
+      "subcategory": "Extraction biologique et biomining"
+    }
+  ],
+  "categories": [
+    {
+      "id": "CAT-01",
+      "name": "Exploration et prospection",
+      "subcategories": [
+        {
+          "id": "CAT-01-01",
+          "name": "Observation et télédétection"
+        },
+        {
+          "id": "CAT-01-02",
+          "name": "Prospection et caractérisation des ressources"
+        }
+      ]
+    },
+    {
+      "id": "CAT-02",
+      "name": "Systèmes numériques, communications et IA",
+      "subcategories": [
+        {
+          "id": "CAT-02-01",
+          "name": "Communications et réseaux"
+        },
+        {
+          "id": "CAT-02-02",
+          "name": "Navigation, positionnement et temps"
+        },
+        {
+          "id": "CAT-02-03",
+          "name": "Avionique et calcul spatial"
+        },
+        {
+          "id": "CAT-02-04",
+          "name": "Autonomie et fiabilité"
+        },
+        {
+          "id": "CAT-02-05",
+          "name": "IA embarquée et calcul distribué"
+        }
+      ]
+    },
+    {
+      "id": "CAT-03",
+      "name": "Énergie et gestion thermique",
+      "subcategories": [
+        {
+          "id": "CAT-03-01",
+          "name": "Production et conversion énergétique"
+        },
+        {
+          "id": "CAT-03-02",
+          "name": "Stockage énergétique"
+        },
+        {
+          "id": "CAT-03-03",
+          "name": "Transmission et distribution de puissance"
+        },
+        {
+          "id": "CAT-03-04",
+          "name": "Gestion thermique et radiative"
+        }
+      ]
+    },
+    {
+      "id": "CAT-04",
+      "name": "Propulsion, mobilité et logistique",
+      "subcategories": [
+        {
+          "id": "CAT-04-01",
+          "name": "Lanceurs et transport atmosphérique"
+        },
+        {
+          "id": "CAT-04-02",
+          "name": "Propulsion chimique et autophage"
+        },
+        {
+          "id": "CAT-04-03",
+          "name": "Propulsion électrique, nucléaire et avancée"
+        },
+        {
+          "id": "CAT-04-04",
+          "name": "Transfert orbital et gestion des ergols"
+        },
+        {
+          "id": "CAT-04-05",
+          "name": "Atterrissage et mobilité de surface"
+        },
+        {
+          "id": "CAT-04-06",
+          "name": "Fret et transport ferroviaire"
+        }
+      ]
+    },
+    {
+      "id": "CAT-05",
+      "name": "Extraction, ISRU et matériaux",
+      "subcategories": [
+        {
+          "id": "CAT-05-01",
+          "name": "Excavation et extraction minière"
+        },
+        {
+          "id": "CAT-05-02",
+          "name": "Eau et volatils"
+        },
+        {
+          "id": "CAT-05-03",
+          "name": "Extraction d’oxygène et procédés chimiques"
+        },
+        {
+          "id": "CAT-05-04",
+          "name": "Métallurgie et raffinage"
+        },
+        {
+          "id": "CAT-05-05",
+          "name": "Recyclage et valorisation de coproduits"
+        },
+        {
+          "id": "CAT-05-06",
+          "name": "Matériaux et fabrication à partir du régolithe"
+        },
+        {
+          "id": "CAT-05-07",
+          "name": "Extraction biologique et biomining"
+        }
+      ]
+    },
+    {
+      "id": "CAT-06",
+      "name": "Robotique et automatisation industrielle",
+      "subcategories": [
+        {
+          "id": "CAT-06-01",
+          "name": "Robotique comme service et maintenance"
+        },
+        {
+          "id": "CAT-06-02",
+          "name": "Déploiement et assemblage robotisés"
+        },
+        {
+          "id": "CAT-06-03",
+          "name": "Automatisation et inspection robotisée"
+        }
+      ]
+    },
+    {
+      "id": "CAT-07",
+      "name": "Infrastructures et habitat",
+      "subcategories": [
+        {
+          "id": "CAT-07-01",
+          "name": "Infrastructures de surface et services"
+        },
+        {
+          "id": "CAT-07-02",
+          "name": "Infrastructures orbitales et assemblage modulaire"
+        },
+        {
+          "id": "CAT-07-03",
+          "name": "Habitat, support-vie et bioproduction"
+        }
+      ]
     }
   ]
 }

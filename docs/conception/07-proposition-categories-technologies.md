@@ -1,6 +1,6 @@
 # Proposition de catégories technologiques
 
-**Statut : proposition à valider.** Ce document organise les familles observées dans l’inventaire documentaire ; il ne modifie ni ne classe encore les entrées du JSON. Les noms ci-dessous sont des catégories de conception, pas des technologies déjà validées.
+**Statut : classification v0.1 appliquée aux inventaires à la demande de l’utilisateur.** Les sept domaines ci-dessous organisent les familles observées dans le corpus ; chaque entrée possède désormais un domaine principal et une sous-catégorie dans le JSON, le XLSX et le tableau d’inventaire. Les paliers ne sont pas attribués. La classification reste révisable.
 
 ## Recommandation
 
@@ -8,15 +8,19 @@ Je recommande sept grands domaines affichés comme les « cercles » principaux 
 
 | Grand domaine | Sous-catégories candidates | Exemples déjà présents dans l’inventaire |
 |---|---|---|
-| **1. Exploration et connaissance** | Observation et cartographie ; prospection ; géologie et caractérisation des ressources ; navigation, positionnement et temps ; traitement et transmission des données scientifiques | Télédétection, prospection des ressources, PNT, communications optiques, filtrage embarqué de données |
-| **2. Énergie et environnement thermique** | Production ; stockage ; distribution locale ; transmission sans fil ; gestion de la chaleur et du froid | Solaire de surface, pile à combustible régénérative, réacteur de fission de surface, transmission optique ou RF, hubs thermiques |
-| **3. Extraction et transformation des ressources** | Excavation et manutention ; eau et volatils ; extraction d’oxygène ; métallurgie ; matériaux de construction ; recyclage et économie circulaire | Extraction de glace, électrolyse du régolithe fondu, réduction carbothermique, raffinage des métaux, Re-ISRU, vitrification laser |
-| **4. Transport et logistique spatiale** | Services de lancement ; lanceurs et moteurs ; transfert et propulsion orbitale ; atterrissage ; mobilité de surface ; fret et réseaux logistiques | Prestataires de lancement, lanceur réutilisable, transfert cryogénique, SEP/NEP/NTP, atterrisseurs, rovers, train lunaire, hubs et dépôts |
-| **5. Robotique, automatisation et IA** | Manipulation et assemblage robotisés ; maintenance ; autonomie des véhicules ; avionique et calcul embarqué ; IA embarquée ; essaims et calcul distribué | Assemblage robotique, inspection de satellites, navigation autonome, inférence basse consommation, accélérateurs FPGA/SoC, essaims autonomes |
-| **6. Infrastructures et production industrielle** | Sites d’exploitation ; plateformes et routes ; ateliers et usines ; interfaces d’assemblage ; réseaux de surface ; hubs orbitaux et cislunaires | Plateformes d’atterrissage, routes consolidées, interfaces modulaires, tours et hubs, assemblage en orbite, usines de traitement |
-| **7. Présence humaine et habitat** | Support-vie ; habitats et protection ; activité extravéhiculaire ; mobilité habitée ; santé et sécurité ; agriculture et bioproduction | ECLSS et recyclage, rover pressurisé, biomanufacturing, culture de plantes, protection contre les radiations |
+| **1. Exploration et prospection** | Observation ; cartographie ; prospection géologique ; caractérisation et suivi des gisements ; analyse des données scientifiques | Télescope UV/SWIR en essaim. **La prospection lunaire et minière reste à documenter ou à concevoir** dans le corpus actuel. |
+| **2. Systèmes numériques, communications et IA** | Avionique ; réseaux de données ; communications ; PNT ; calcul embarqué et distribué ; IA embarquée ; autonomie logicielle | Communications optiques, PNT, avionique modulaire, réseaux embarqués, inférence IA, FPGA/SoC, essaims et edge computing |
+| **3. Énergie et gestion thermique** | Production ; stockage ; conversion ; distribution ; transmission d’énergie ; dissipation thermique et contrôle des températures | Solaire de surface, pile à combustible régénérative, fission de surface, transmission laser ou RF, hubs thermiques, radiateurs |
+| **4. Propulsion, mobilité et logistique** | Services de lancement ; lanceurs et moteurs ; propulsion orbitale ; transfert et ravitaillement ; atterrissage ; véhicules de surface ; fret | Prestataires de lancement (accès initial en jeu), lanceur réutilisable, propulsion autophage, SEP/NEP/NTP, atterrisseurs, rovers, train lunaire |
+| **5. Extraction, ISRU et matériaux** | Excavation ; eau et volatils ; oxygène ; raffinage et métallurgie ; fabrication de matériaux ; réemploi et recyclage | Extraction de glace, électrolyses, réduction carbothermique, métaux, Re-ISRU, frittage et construction par régolithe |
+| **6. Robotique et automatisation industrielle** | Manipulation ; déploiement ; maintenance ; assemblage robotique ; manutention ; automatisation d’usines et de réseaux | Robotique comme service, maintenance et déballage robotisés, assemblage de structures, chargement ferroviaire, assemblage en orbite |
+| **7. Infrastructures et habitat** | Sites et réseaux de surface ; plateformes et routes ; ateliers et usines ; hubs et dépôts ; interfaces structurales ; habitats ; support-vie et bioproduction | Plateformes d’atterrissage, rails et stations, hubs, interfaces orbitales, support-vie, rover pressurisé, cultures et biomanufacturing |
 
-Ces domaines se croisent volontairement. Le train lunaire relève du **transport** ; ses voies et stations relèvent aussi des **infrastructures** ; son fonctionnement dépend de l’**énergie** et de la **robotique**. Pour garder une lecture nette, chaque technologie devrait avoir **un domaine principal**, puis des étiquettes secondaires (énergie, robotique, surface lunaire, orbital, humain, etc.) et des liens de prérequis vers les autres domaines.
+Ces domaines se croisent volontairement. Le train lunaire relève du **transport** ; ses voies et stations relèvent aussi des **infrastructures** ; son fonctionnement dépend de l’**énergie** et de la **robotique**. Pour garder une lecture nette, chaque technologie aurait **un domaine principal**, puis des étiquettes secondaires (énergie, robotique, surface lunaire, orbital, humain, maturité, etc.) et des liens de prérequis vers les autres domaines. Une capacité absente des sources peut être ajoutée plus tard comme technologie de conception, clairement marquée comme extrapolation ou invention de gameplay.
+
+### Point de méthode : entrées documentaires et technologies de jeu
+
+Les **149 entrées** sont des lignes d’inventaire documentaire, rangées dans **7 catégories et 28 sous-catégories** ; elles ne correspondent pas nécessairement à 149 recherches distinctes dans l’arbre. Le classeur Excel et le JSON contiennent chacun les deux champs de classification pour chaque entrée. Quelques concepts sont déjà répétés dans plusieurs sources, notamment l’électrolyse du régolithe fondu (TECH-010 et TECH-063) et les familles NTP, NEP et SEP (TECH-076–078 et TECH-138–140). Au moment d’établir la liste des nœuds de jeu, il faudra regrouper les occurrences d’un même concept en conservant toutes leurs références, et distinguer un concept général d’un système précis comme la propulsion autophage et OPAL.
 
 ## Une progression qui donne envie de jouer
 
@@ -44,7 +48,7 @@ Ainsi, la recherche de lanceurs et de pas de tir devient une voie de croissance 
 
 ## L’IA comme accélérateur de recherche
 
-L’IA spatiale appartient au domaine **Robotique, automatisation et IA**, mais ses bénéfices doivent traverser l’arbre. Elle peut analyser les données de prospection, repérer des procédés plus efficaces, accélérer les essais, assister la maintenance et améliorer la coordination des véhicules. En jeu, cela se traduit par un bonus de recherche et par des effets de rendement ou de disponibilité dans les domaines concernés.
+L’IA spatiale est classée dans **Systèmes numériques, communications et IA**, mais ses bénéfices traversent l’arbre. Elle peut analyser les données de prospection, repérer des procédés plus efficaces, accélérer les essais, assister la maintenance et améliorer la coordination des véhicules. En jeu, cela se traduit par un bonus de recherche et par des effets de rendement ou de disponibilité dans les domaines concernés.
 
 Pour rendre ce bonus intéressant et crédible, la recherche assistée par IA dépend de moyens concrets : données de mission, capteurs, calcul embarqué ou au sol, alimentation électrique, communications et robustesse aux radiations. Les premiers niveaux peuvent aider modestement la recherche à partir des données ramenées par les missions ; les niveaux avancés demandent davantage de calcul et de données. Le bonus devrait avoir des rendements décroissants et ne jamais remplacer les prérequis physiques : une IA peut améliorer l’étude d’une usine, elle ne livre ni l’énergie, ni les matériaux, ni l’usine.
 
@@ -68,11 +72,11 @@ Les cercles représentent des domaines, pas les phases de campagne. La conquête
 
 ## Décisions à valider ensemble
 
-1. Valider, renommer ou fusionner les sept domaines principaux.
-2. Décider si **Présence humaine et habitat** mérite un grand domaine dès la progression lunaire, ou s’il devient plus visible au moment de Mars.
-3. Confirmer que l’IA reste une sous-catégorie identifiable avec des effets transversaux sur la recherche.
-4. Choisir l’étape suivante : répartir les 143 entrées de l’inventaire entre domaines principaux et sous-catégories candidates, sans encore modifier le JSON source tant que cette proposition n’est pas validée.
+1. Réviser les noms ou les frontières des sept domaines après lecture de l’affectation.
+2. Vérifier si **Infrastructures et habitat** regroupe clairement les installations industrielles et les systèmes de présence humaine, qui arrivent à des moments différents de la progression.
+3. Confirmer que l’IA figure dans le domaine numérique tout en conservant son bonus transversal de recherche.
+4. Repérer les technologies affectées à la mauvaise branche, les doublons documentaires et les sous-catégories à compléter. Les paliers restent à définir séparément.
 
 ## Sources et limites
 
-Les exemples sont tirés de l’inventaire local [06 — technologies et sources](06-inventaire-technologies-sources.md), lui-même fondé sur les PDF listés dans `datasource/`. Les domaines, les profils d’entreprise et les règles de progression sont des propositions de conception, pas des conclusions scientifiques. Les inspirations de jeux ci-dessus renseignent des formes de progression, pas le contenu scientifique du jeu.
+Les exemples sont tirés de l’inventaire local [06 — technologies et sources](06-inventaire-technologies-sources.md), qui contient actuellement 149 entrées fondées sur les PDF listés dans `datasource/`. Les domaines, les profils d’entreprise et les règles de progression sont des propositions de conception, pas des conclusions scientifiques. Les inspirations de jeux ci-dessus renseignent des formes de progression, pas le contenu scientifique du jeu.

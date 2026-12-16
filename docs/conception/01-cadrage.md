@@ -1,27 +1,40 @@
-# Conception v0.1 — 10 décembre 2026
+# Conception v0.2 — 14 décembre 2026
 
 ## Intention et périmètre
 
 Créer un compte, nommer sa société, financer puis exploiter une chaîne industrielle spatiale. Le premier accomplissement est une entreprise lunaire durable, pas simplement un alunissage. Interface en tableaux : trésorerie, stocks par site, capacités, contrats, recherches, chantiers et missions.
 
-La progression ci-dessous est une proposition. Le joueur achète d'abord les services de lancement et les équipements disponibles ; il ne réinvente pas toute l'astronautique. Une technologie débloquée signifie capacité acquise et qualifiée par sa société, pas découverte mondiale.
+Le joueur achète d'abord les services de lancement et les équipements disponibles ; il ne réinvente pas toute l'astronautique. Une technologie débloquée signifie capacité acquise et qualifiée par sa société, pas découverte mondiale.
+
+## Positionnement : Universal Paperclips × OGame
+
+Le cap de conception est un mélange des deux références, adapté à une entreprise spatiale réaliste, au jeu solo initial et à un temps simulé accéléré.
+
+| Référence | Ce que l’on veut reprendre comme sensation ou structure | Ce que Solar System Mining en fait |
+|---|---|---|
+| **Universal Paperclips** | Démarrer avec une action simple, automatiser progressivement, voir la production et les revenus s’accélérer, puis découvrir de nouveaux niveaux de ressources et de problèmes à résoudre. | Faire passer la société de missions sous-traitées à une entreprise intégrée, puis à une industrie lunaire, sans perdre le fil économique entre les étapes. |
+| **OGame** | Gérer une économie par bâtiments et capacités, planifier recherches et constructions, respecter les prérequis, envoyer des missions et développer plusieurs sites sur la durée. | Organiser les contrats, recherches, usines, flottes et sites dans des tableaux et des files d’action asynchrones. Le joueur planifie les opérations ; il ne pilote pas les fusées en temps réel. |
+
+La boucle centrale devient : **obtenir des contrats → générer des revenus et des données → rechercher → automatiser et augmenter la capacité → réduire les coûts ou servir de nouveaux marchés → financer l’expansion**. La croissance doit donner une sensation d’accélération, mais rester limitée par la demande, les stocks, l’énergie, la production, les lancements, les risques et les délais logistiques.
+
+Les décisions du joueur portent sur les priorités, les budgets, les capacités et les risques. Les tâches répétitives deviennent automatisables ; la progression ne doit pas reposer durablement sur des clics manuels ou une connexion permanente. Les files d’action et le temps hors ligne sont à concevoir selon le temps simulé accéléré du projet, pas à recopier comme attente réelle d’OGame. Les codes visuels, textes, factions, noms et règles propriétaires des jeux de référence ne sont pas repris.
+
+OGame apporte une inspiration de planification d’empire et de progression par ressources, technologies et missions ; sa compétition multijoueur et ses mécaniques militaires ne font pas partie du périmètre initial solo. Universal Paperclips illustre la montée de la production manuelle vers l’automatisation et le changement d’échelle ; Solar System Mining conserve en plus une économie à coûts, contrats, capacités et contraintes physiques.
 
 ## Phases et objectifs observables
 
+La progression ci-dessous reste une proposition de cadrage ; les boucles et sous-phases sont détaillées dans les documents dédiés.
+
 | Phase | Décisions du joueur | Condition de réussite proposée |
 |---|---|---|
-| 0 — Société terrestre | Choisir un contrat scientifique, acheter des données et réserver du fret | Mission financée, réserve d'exploitation conservée |
-| 1 — Reconnaissance lunaire | Choisir site, prospecter, comparer ressource et accès énergétique | Site caractérisé et démonstrateur livré |
-| 2 — Installation robotique | Installer énergie, communications, atelier et stocks de secours | Installation capable de fonctionner pendant un cycle local défavorable |
-| 3 — Première production | Choisir filière eau polaire ou oxygène du régolithe | Lot conforme produit, stocké puis livré à un client |
-| 4 — Entreprise pérenne | Arbitrer maintenance, capacité et contrats | Flux de trésorerie opérationnel positif sur trois cycles comptables et réserve couvrant le prochain ravitaillement |
-| 5A — Astéroïdes | Prospecter des cibles, financer une mission longue, choisir les produits | Ressource caractérisée, lot livré et marge logistique positive |
-| 5B — Réseau cislunaire | Dépôts, ravitaillement, assemblage et transport récurrent | Plusieurs sites ravitaillés sans pénurie critique |
-| 6 — Préparation martienne | Envoyer énergie, robots et production de consommables | Avant-poste robotique testé et secours disponibles avant équipage |
-| 7 — Colonie martienne | Habitat, recyclage, alimentation et industrie | Population soutenue sur un cycle de ravitaillement avec réserves ; autonomie partielle explicitement mesurée |
-| 8 — Expansion | Diversifier corps, produits et transports | Objectifs ouverts de rentabilité, résilience et couverture industrielle |
+| 0 — Création de la société | Choisir le profil de départ, nommer l’entreprise et sélectionner une première offre commerciale | Un premier contrat et un lancement compatibles avec les moyens de départ sont disponibles sans recherche préalable |
+| 1.1 — Démarrage commercial | Signer des contrats, louer des services de lancement, choisir missions et risques, commencer la recherche | Activité génératrice de revenus et premières recherches financées |
+| 1.2 — Autonomie industrielle | Développer technologies, usines, lanceurs et pas de tir ; dimensionner la production tout en continuant les contrats | Capacité interne soutenable qui finance une partie du programme lunaire et n’interrompt pas l’activité commerciale |
+| 2 — Conquête lunaire | Prospecter, choisir un site, installer des opérations robotisées, extraire des ressources et chercher des débouchés | Entreprise lunaire durable, avec production utile, maintenance et chaîne logistique financée |
+| Branche astéroïdes — en parallèle ou après l’amorçage lunaire | Prospecter des cibles, financer des missions selon leurs fenêtres et comparer les départs orbitaux ou cislunaires | Ressource caractérisée et chaîne d’exploitation dont le débouché couvre la logistique |
+| 3 — Mars et expansion du réseau | Réutiliser les capacités lunaire, industrielle et logistique pour installer des opérations martiennes et étendre les marchés | Autonomie partielle mesurée, réserves suffisantes et activités maintenues au-delà d’un cycle de ravitaillement |
 
-La prospection des astéroïdes peut commencer dès la phase 2 si financée ; elle ne nécessite pas de terminer la Lune. Mars n'exige pas les astéroïdes. La phase 4 conclut le premier périmètre jouable ; les suivantes structurent les extensions.
+La phase 1.1 est détaillée dans [la boucle contrats, lancements et recherche](08-boucle-de-jeu-phase-1.md). La phase 2 est un programme de longue durée, pas une mission unique. Ses sous-phases — prospection, implantation, opérations de surface, extraction pilote et économie pérenne — sont décrites dans [la proposition des phases 1.2 et 2](09-phases-1-2-industrie-lune-asteroides.md). Les astéroïdes peuvent devenir une branche parallèle : le jeu ne suppose pas qu’une base lunaire soit toujours le meilleur point de départ pour chaque cible.
 
 ## Démarrage immédiat et progression vers ses propres lancements
 
@@ -78,6 +91,7 @@ La progression hors ligne est souhaitée comme proposition de design, avec arrê
 2. Détailler chaque procédé lunaire : entrées, sorties, énergie, chaleur, maintenance, rendement et maturité avec pages sources.
 3. Jouer sur papier deux parcours : eau polaire et oxygène du régolithe, jusqu'à la pérennité.
 4. Fixer seulement ensuite capital initial, demande, prix, durées et rythme des déblocages.
-5. Définir les écrans et le premier périmètre implémentable.
+5. Valider le parcours, l’automatisation et le périmètre de la première alpha dans [la proposition de préparation alpha](10-preparation-alpha.md).
+6. Définir les écrans et le premier périmètre implémentable.
 
 Vue 3, Rust, éventuel Laravel PHP, PostgreSQL, Redis et Kafka restent des pistes. Le sens de « Laravel Rust » doit être précisé avant choix technique. Aucun besoin d'infrastructure n'est décidé par ce document.

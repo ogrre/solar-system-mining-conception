@@ -1,6 +1,6 @@
 # Corpus et traçabilité
 
-Première lecture de cadrage du corpus de dix PDF, avec lecture des résumés et passages ciblés. Ce n'est pas une revue exhaustive ni une vérification indépendante des performances. Les pages indiquées sont celles du PDF, comptées depuis 1. Les tableaux et figures n'ont pas fait l'objet d'une validation visuelle ; ne pas en importer de valeurs chiffrées à ce stade.
+Première lecture de cadrage du corpus actuel de treize PDF, avec lecture des résumés et passages ciblés. Ce n'est pas une revue exhaustive ni une vérification indépendante des performances. Les pages indiquées sont celles du PDF, comptées depuis 1. Les tableaux et figures n'ont pas fait l'objet d'une validation visuelle ; ne pas en importer de valeurs chiffrées à ce stade.
 
 | ID | Fichier dans datasource/ | Usage et repères |
 |---|---|---|
@@ -13,6 +13,9 @@ Première lecture de cadrage du corpus de dix PDF, avec lecture des résumés et
 | S7 | A_Review_of_Machine_Learning_in_Embedded_Space_Systems_Challenges_Techniques_and_Future_Directions.pdf | Eshaq et al., 2026 ; DOI 10.1109/ACCESS.2026.3711682 ; résumé p. 1. IA embarquée sous contraintes de puissance, mémoire et fiabilité. |
 | S8 | SSDS SmallSat 2026-STRIVES-corrected2.pdf | NASA, Jan Stupl, 25 août 2026 ; titre p. 1. Essaims, nouvelles plateformes, IA et edge computing ; détails des démonstrations à dépouiller. |
 | S9 | IAC2025_OPAL_article_author_version.pdf | Gros, Cantos Gálvez et Celette, *Application of autophage rocket propulsion to high thrust in-space transportation: a performance and feasibility analysis*, 76e IAC, septembre 2025 ; version auteur déposée sur HAL le 3 février 2026, DOI 10.52202/083090-0076. Principe p. 4–5 PDF, méthode et hypothèses de masse p. 5–7, avantages et défis d’usage spatial p. 8. Résultats de performances modélisés, non démonstration en vol. [Notice HAL](https://hal.science/hal-05491987v1). |
+| S10 | 1-s2.0-S0263876226005642-main.pdf | Zorpas et Naddeo, *Asteroid and lunar space resources for future space industry*, Chemical Engineering Research and Design 234 (2026), DOI 10.1016/j.cherd.2026.08.047. Article de perspective sur ressources, ISRU, capture et défis de gouvernance ; les architectures minières proposées sont exploratoires, pas des systèmes qualifiés. |
+| S11 | 2608.21358v1.pdf | Li et al., *Mining beyond Earth with Space Robots: Exploration, Sampling, and Extraction*, arXiv:2608.21358v1 (21 août 2026). Revue et cadre conceptuel en six étapes ; utile pour structurer prospection, détection robotique, échantillonnage, excavation et extraction, mais ne valide pas une chaîne industrielle opérationnelle. |
+| S12 | s41526-026-00567-3.pdf | *Microbial biomining from asteroidal material onboard the International Space Station*, npj Microgravity 12, 23 (2026), DOI 10.1038/s41526-026-00567-3. Expérience BioAsteroid de bio-lixiviation d'un matériau météoritique en microgravité ; preuve de concept expérimentale, sans rentabilité commerciale démontrée. |
 
 ## Discipline scientifique
 
