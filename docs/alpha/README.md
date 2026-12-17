@@ -1,17 +1,9 @@
-# Dossier de conception — Alpha
+# Alpha Design
 
-Ce dossier rassemble la proposition de tranche jouable initiale. Il reste en **conception** : les points signalés « à valider » ne sont pas des décisions acquises et aucun développement applicatif n'est autorisé par ces documents.
+This folder describes the proposed first playable slice. It is design material: items marked for validation remain proposals until explicitly confirmed.
 
-## Pages
+- [Alpha journey and milestone](parcours-et-jalon.md)
+- [Gameplay loops, economy, and automation](boucles-et-automatisation.md)
+- [System scope and open questions](perimetre-et-decisions.md)
 
-- [Parcours et jalon de l'alpha](parcours-et-jalon.md)
-- [Boucles de jeu, économie et automatisation](boucles-et-automatisation.md)
-- [Périmètre des systèmes et questions à trancher](perimetre-et-decisions.md)
-
-## Références de conception
-
-- [Préparation alpha détaillée](../conception/10-preparation-alpha.md)
-- [Boucle de phase 1 : contrats, lancements, risques et recherche](../conception/08-boucle-de-jeu-phase-1.md)
-- [Phases 1.2, industrie, Lune et astéroïdes](../conception/09-phases-1-2-industrie-lune-asteroides.md)
-- [Cadrage global du jeu](../conception/01-cadrage.md)
-- [Dossier du concept et décisions validées](../concept-valide/README.md)
+Related references include the [detailed alpha preparation](../conception/10-preparation-alpha.md), [phase-one gameplay loop](../conception/08-boucle-de-jeu-phase-1.md), and [confirmed concept records](../concept-valide/README.md).
